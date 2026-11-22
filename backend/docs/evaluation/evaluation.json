@@ -1,0 +1,5992 @@
+{
+  "trials": [
+    {
+      "scenario": "Balanced",
+      "seed": 7,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 41,
+      "schedule_sha256": "8cfebbca4540ffed689acb73b150de33236fc6485b3b2c3cd793f6543e184afe",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 16,
+        "inserted_vehicles": 41,
+        "in_network_at_end": 25,
+        "not_inserted": 0,
+        "incomplete_trips": 25,
+        "stopped_vehicle_seconds": 1095.300000000005,
+        "stopped_s_per_arrival": 26.714634146341584,
+        "mean_queue": 9.127500000000042,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 552,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 41,
+        "in_network_at_end": 24,
+        "not_inserted": 0,
+        "incomplete_trips": 24,
+        "stopped_vehicle_seconds": 1069.6000000000013,
+        "stopped_s_per_arrival": 26.08780487804881,
+        "mean_queue": 8.913333333333345,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 573,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -0.6268292682927736,
+          "percent": -2.3463891171371865
+        },
+        "mean_queue": {
+          "difference": -0.21416666666669748,
+          "percent": -2.3463891171371842
+        },
+        "completed_trips": {
+          "difference": 1,
+          "percent": 6.25
+        },
+        "throughput_vph": {
+          "difference": 30.0,
+          "percent": 6.25
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 19,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 44,
+      "schedule_sha256": "d48a770070fd62db952f45397d96c6395b6faccca55bd3aea3895958af0c203a",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 12,
+        "inserted_vehicles": 44,
+        "in_network_at_end": 32,
+        "not_inserted": 0,
+        "incomplete_trips": 32,
+        "stopped_vehicle_seconds": 1092.9999999999964,
+        "stopped_s_per_arrival": 24.84090909090901,
+        "mean_queue": 9.108333333333302,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 401,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 12,
+        "inserted_vehicles": 44,
+        "in_network_at_end": 32,
+        "not_inserted": 0,
+        "incomplete_trips": 32,
+        "stopped_vehicle_seconds": 950.6999999999994,
+        "stopped_s_per_arrival": 21.606818181818166,
+        "mean_queue": 7.922499999999995,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 425,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.234090909090842,
+          "percent": -13.01921317474817
+        },
+        "mean_queue": {
+          "difference": -1.1858333333333073,
+          "percent": -13.019213174748158
+        },
+        "completed_trips": {
+          "difference": 0,
+          "percent": 0.0
+        },
+        "throughput_vph": {
+          "difference": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 31,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 34,
+      "schedule_sha256": "66e24f1ea80024aa87f99fa9a3e3b43cdfb44ef0f2606ac7d42905ab3ea18549",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 11,
+        "inserted_vehicles": 34,
+        "in_network_at_end": 23,
+        "not_inserted": 0,
+        "incomplete_trips": 23,
+        "stopped_vehicle_seconds": 657.8999999999994,
+        "stopped_s_per_arrival": 19.349999999999984,
+        "mean_queue": 5.4824999999999955,
+        "throughput_vph": 330.0,
+        "safety_violations": 0,
+        "occupied_steps": 367,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 13,
+        "inserted_vehicles": 34,
+        "in_network_at_end": 21,
+        "not_inserted": 0,
+        "incomplete_trips": 21,
+        "stopped_vehicle_seconds": 671.2000000000033,
+        "stopped_s_per_arrival": 19.741176470588332,
+        "mean_queue": 5.593333333333361,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 432,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": 0.3911764705883485,
+          "percent": 2.021583827329968
+        },
+        "mean_queue": {
+          "difference": 0.11083333333336576,
+          "percent": 2.0215838273299744
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 18.181818181818183
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 18.181818181818183
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 47,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 41,
+      "schedule_sha256": "3b832e2aef97b7087ccbbf372d870d31e5a1315987bb57286d688d14534480b0",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 15,
+        "inserted_vehicles": 41,
+        "in_network_at_end": 26,
+        "not_inserted": 0,
+        "incomplete_trips": 26,
+        "stopped_vehicle_seconds": 1273.5000000000027,
+        "stopped_s_per_arrival": 31.060975609756163,
+        "mean_queue": 10.612500000000022,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 491,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 41,
+        "in_network_at_end": 24,
+        "not_inserted": 0,
+        "incomplete_trips": 24,
+        "stopped_vehicle_seconds": 1202.0999999999951,
+        "stopped_s_per_arrival": 29.31951219512183,
+        "mean_queue": 10.01749999999996,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 543,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -1.7414634146343317,
+          "percent": -5.60659599528916
+        },
+        "mean_queue": {
+          "difference": -0.5950000000000628,
+          "percent": -5.606595995289155
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 13.333333333333334
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 13.333333333333334
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 73,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 28,
+      "schedule_sha256": "7fd8473b7bd196d78b777d1c4d07a09c0dfd45563c7f3b70318be899b5af0b6f",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 11,
+        "inserted_vehicles": 28,
+        "in_network_at_end": 17,
+        "not_inserted": 0,
+        "incomplete_trips": 17,
+        "stopped_vehicle_seconds": 851.1000000000023,
+        "stopped_s_per_arrival": 30.396428571428654,
+        "mean_queue": 7.092500000000019,
+        "throughput_vph": 330.0,
+        "safety_violations": 0,
+        "occupied_steps": 367,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 14,
+        "inserted_vehicles": 28,
+        "in_network_at_end": 14,
+        "not_inserted": 0,
+        "incomplete_trips": 14,
+        "stopped_vehicle_seconds": 606.700000000001,
+        "stopped_s_per_arrival": 21.667857142857176,
+        "mean_queue": 5.055833333333341,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 488,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -8.728571428571477,
+          "percent": -28.71577957936796
+        },
+        "mean_queue": {
+          "difference": -2.0366666666666777,
+          "percent": -28.715779579367954
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 27.272727272727273
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 27.272727272727273
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 101,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 47,
+      "schedule_sha256": "e7edc120887abe9ae11dabd9824eaba27d41978c6eed561bb1eb86af3645ad1a",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 17,
+        "inserted_vehicles": 47,
+        "in_network_at_end": 30,
+        "not_inserted": 0,
+        "incomplete_trips": 30,
+        "stopped_vehicle_seconds": 1347.5000000000016,
+        "stopped_s_per_arrival": 28.67021276595748,
+        "mean_queue": 11.22916666666668,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 582,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 47,
+        "in_network_at_end": 30,
+        "not_inserted": 0,
+        "incomplete_trips": 30,
+        "stopped_vehicle_seconds": 1284.100000000006,
+        "stopped_s_per_arrival": 27.32127659574481,
+        "mean_queue": 10.700833333333383,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 603,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -1.3489361702126708,
+          "percent": -4.70500927643751
+        },
+        "mean_queue": {
+          "difference": -0.5283333333332969,
+          "percent": -4.705009276437518
+        },
+        "completed_trips": {
+          "difference": 0,
+          "percent": 0.0
+        },
+        "throughput_vph": {
+          "difference": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 127,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 39,
+      "schedule_sha256": "a287489a39631e50448a9426cd9a07c7fcb95ddeb4076d100a26c3a50e832d68",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 13,
+        "inserted_vehicles": 39,
+        "in_network_at_end": 26,
+        "not_inserted": 0,
+        "incomplete_trips": 26,
+        "stopped_vehicle_seconds": 976.9000000000046,
+        "stopped_s_per_arrival": 25.048717948718068,
+        "mean_queue": 8.140833333333372,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 432,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 16,
+        "inserted_vehicles": 39,
+        "in_network_at_end": 23,
+        "not_inserted": 0,
+        "incomplete_trips": 23,
+        "stopped_vehicle_seconds": 829.5,
+        "stopped_s_per_arrival": 21.26923076923077,
+        "mean_queue": 6.9125,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 523,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.7794871794872975,
+          "percent": -15.088545398710604
+        },
+        "mean_queue": {
+          "difference": -1.2283333333333726,
+          "percent": -15.088545398710616
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 23.076923076923077
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 23.076923076923077
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 173,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 46,
+      "schedule_sha256": "f2a874e9440f1c520b13192b66531b0cd15769c71026388cc46769193acd9bf9",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 12,
+        "inserted_vehicles": 46,
+        "in_network_at_end": 34,
+        "not_inserted": 0,
+        "incomplete_trips": 34,
+        "stopped_vehicle_seconds": 1343.0999999999992,
+        "stopped_s_per_arrival": 29.197826086956503,
+        "mean_queue": 11.192499999999994,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 404,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 46,
+        "in_network_at_end": 29,
+        "not_inserted": 0,
+        "incomplete_trips": 29,
+        "stopped_vehicle_seconds": 993.5999999999965,
+        "stopped_s_per_arrival": 21.599999999999923,
+        "mean_queue": 8.279999999999971,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 575,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -7.59782608695658,
+          "percent": -26.02188965825351
+        },
+        "mean_queue": {
+          "difference": -2.9125000000000227,
+          "percent": -26.021889658253514
+        },
+        "completed_trips": {
+          "difference": 5,
+          "percent": 41.666666666666664
+        },
+        "throughput_vph": {
+          "difference": 150.0,
+          "percent": 41.666666666666664
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 211,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 38,
+      "schedule_sha256": "16aa35d6756a5b079c324c64e5e7fab765c000732477701c6809ec57e0fd5de7",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 14,
+        "inserted_vehicles": 38,
+        "in_network_at_end": 24,
+        "not_inserted": 0,
+        "incomplete_trips": 24,
+        "stopped_vehicle_seconds": 1025.6999999999985,
+        "stopped_s_per_arrival": 26.992105263157853,
+        "mean_queue": 8.547499999999987,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 455,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 38,
+        "in_network_at_end": 21,
+        "not_inserted": 0,
+        "incomplete_trips": 21,
+        "stopped_vehicle_seconds": 803.6999999999981,
+        "stopped_s_per_arrival": 21.14999999999995,
+        "mean_queue": 6.697499999999985,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 555,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -5.8421052631579045,
+          "percent": -21.64375548405974
+        },
+        "mean_queue": {
+          "difference": -1.8500000000000023,
+          "percent": -21.643755484059724
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 21.428571428571427
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 21.428571428571427
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 277,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 48,
+      "schedule_sha256": "c0f18a66009f1fcff1267097fc070e73a4416fe45e13c52e6976b932e1bd98e5",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 17,
+        "inserted_vehicles": 48,
+        "in_network_at_end": 31,
+        "not_inserted": 0,
+        "incomplete_trips": 31,
+        "stopped_vehicle_seconds": 1094.300000000002,
+        "stopped_s_per_arrival": 22.79791666666671,
+        "mean_queue": 9.119166666666683,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 581,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 18,
+        "inserted_vehicles": 48,
+        "in_network_at_end": 30,
+        "not_inserted": 0,
+        "incomplete_trips": 30,
+        "stopped_vehicle_seconds": 990.3999999999995,
+        "stopped_s_per_arrival": 20.633333333333322,
+        "mean_queue": 8.253333333333329,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 628,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.164583333333386,
+          "percent": -9.494654116787201
+        },
+        "mean_queue": {
+          "difference": -0.8658333333333541,
+          "percent": -9.4946541167872
+        },
+        "completed_trips": {
+          "difference": 1,
+          "percent": 5.882352941176471
+        },
+        "throughput_vph": {
+          "difference": 30.0,
+          "percent": 5.882352941176471
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 7,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 109,
+      "schedule_sha256": "a2dfe7fd4094352438b90ff2b6c768cb77b822a99dd9a5ca3395cdd528c2bd94",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 48,
+        "inserted_vehicles": 95,
+        "in_network_at_end": 47,
+        "not_inserted": 14,
+        "incomplete_trips": 61,
+        "stopped_vehicle_seconds": 5919.000000000004,
+        "stopped_s_per_arrival": 54.30275229357802,
+        "mean_queue": 19.73000000000001,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1550,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 52,
+        "inserted_vehicles": 100,
+        "in_network_at_end": 48,
+        "not_inserted": 9,
+        "incomplete_trips": 57,
+        "stopped_vehicle_seconds": 5621.3,
+        "stopped_s_per_arrival": 51.571559633027526,
+        "mean_queue": 18.737666666666666,
+        "throughput_vph": 624.0,
+        "safety_violations": 0,
+        "occupied_steps": 1626,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.731192660550491,
+          "percent": -5.02956580503469
+        },
+        "mean_queue": {
+          "difference": -0.9923333333333453,
+          "percent": -5.029565805034692
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 8.333333333333334
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 8.333333333333334
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 19,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 97,
+      "schedule_sha256": "9b31cd7a2656749726f89ac58a2804feeae1c9d229dd13b9d02a3b697226c63d",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 43,
+        "inserted_vehicles": 91,
+        "in_network_at_end": 48,
+        "not_inserted": 6,
+        "incomplete_trips": 54,
+        "stopped_vehicle_seconds": 6225.899999999986,
+        "stopped_s_per_arrival": 64.18453608247408,
+        "mean_queue": 20.752999999999954,
+        "throughput_vph": 516.0,
+        "safety_violations": 0,
+        "occupied_steps": 1393,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 45,
+        "inserted_vehicles": 93,
+        "in_network_at_end": 48,
+        "not_inserted": 4,
+        "incomplete_trips": 52,
+        "stopped_vehicle_seconds": 6017.000000000026,
+        "stopped_s_per_arrival": 62.03092783505182,
+        "mean_queue": 20.056666666666754,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 1448,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.1536082474222624,
+          "percent": -3.3553381840370053
+        },
+        "mean_queue": {
+          "difference": -0.6963333333332002,
+          "percent": -3.355338184037015
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 4.651162790697675
+        },
+        "throughput_vph": {
+          "difference": 24.0,
+          "percent": 4.651162790697675
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 31,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 89,
+      "schedule_sha256": "91588f8711ca0b417ffa47f124ec2f59880fb41a2d4a6c0ee25ff9a4fdc066bb",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 43,
+        "inserted_vehicles": 86,
+        "in_network_at_end": 43,
+        "not_inserted": 3,
+        "incomplete_trips": 46,
+        "stopped_vehicle_seconds": 4733.2000000000135,
+        "stopped_s_per_arrival": 53.182022471910265,
+        "mean_queue": 15.777333333333377,
+        "throughput_vph": 516.0,
+        "safety_violations": 0,
+        "occupied_steps": 1401,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 89,
+        "in_network_at_end": 41,
+        "not_inserted": 0,
+        "incomplete_trips": 41,
+        "stopped_vehicle_seconds": 4154.900000000024,
+        "stopped_s_per_arrival": 46.68426966292162,
+        "mean_queue": 13.849666666666748,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1497,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -6.497752808988643,
+          "percent": -12.217949801402595
+        },
+        "mean_queue": {
+          "difference": -1.9276666666666298,
+          "percent": -12.21794980140259
+        },
+        "completed_trips": {
+          "difference": 5,
+          "percent": 11.627906976744185
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 11.627906976744185
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 47,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 101,
+      "schedule_sha256": "4e81fc4ae15cdc8006d19e5e2cbdcd7c398a7df8f708fb111d3527cac52fe0e3",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 47,
+        "inserted_vehicles": 96,
+        "in_network_at_end": 49,
+        "not_inserted": 5,
+        "incomplete_trips": 54,
+        "stopped_vehicle_seconds": 5700.099999999997,
+        "stopped_s_per_arrival": 56.4366336633663,
+        "mean_queue": 19.000333333333323,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1514,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 51,
+        "inserted_vehicles": 100,
+        "in_network_at_end": 49,
+        "not_inserted": 1,
+        "incomplete_trips": 50,
+        "stopped_vehicle_seconds": 5290.6999999999925,
+        "stopped_s_per_arrival": 52.38316831683161,
+        "mean_queue": 17.63566666666664,
+        "throughput_vph": 612.0,
+        "safety_violations": 0,
+        "occupied_steps": 1608,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -4.0534653465346935,
+          "percent": -7.182330134559118
+        },
+        "mean_queue": {
+          "difference": -1.3646666666666825,
+          "percent": -7.1823301345591295
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 8.51063829787234
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 8.51063829787234
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 73,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 91,
+      "schedule_sha256": "91bff15d1254427879de32019e9d7dbdc2369d11dada1184b361946cf7851eb2",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 43,
+        "inserted_vehicles": 90,
+        "in_network_at_end": 47,
+        "not_inserted": 1,
+        "incomplete_trips": 48,
+        "stopped_vehicle_seconds": 4644.999999999994,
+        "stopped_s_per_arrival": 51.04395604395597,
+        "mean_queue": 15.483333333333313,
+        "throughput_vph": 516.0,
+        "safety_violations": 0,
+        "occupied_steps": 1394,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 47,
+        "inserted_vehicles": 91,
+        "in_network_at_end": 44,
+        "not_inserted": 0,
+        "incomplete_trips": 44,
+        "stopped_vehicle_seconds": 3855.200000000009,
+        "stopped_s_per_arrival": 42.36483516483526,
+        "mean_queue": 12.850666666666696,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1493,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -8.67912087912071,
+          "percent": -17.003229278794095
+        },
+        "mean_queue": {
+          "difference": -2.6326666666666174,
+          "percent": -17.00322927879411
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 9.30232558139535
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 9.30232558139535
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 101,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 125,
+      "schedule_sha256": "7aa3d10f80bba42c50f1541a2c187a36bc3e3e9f78886f636a31fed56be607fc",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 49,
+        "inserted_vehicles": 103,
+        "in_network_at_end": 54,
+        "not_inserted": 22,
+        "incomplete_trips": 76,
+        "stopped_vehicle_seconds": 6863.699999999988,
+        "stopped_s_per_arrival": 54.909599999999905,
+        "mean_queue": 22.87899999999996,
+        "throughput_vph": 588.0,
+        "safety_violations": 0,
+        "occupied_steps": 1574,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 52,
+        "inserted_vehicles": 105,
+        "in_network_at_end": 53,
+        "not_inserted": 20,
+        "incomplete_trips": 73,
+        "stopped_vehicle_seconds": 6804.200000000001,
+        "stopped_s_per_arrival": 54.433600000000006,
+        "mean_queue": 22.68066666666667,
+        "throughput_vph": 624.0,
+        "safety_violations": 0,
+        "occupied_steps": 1620,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -0.4759999999998996,
+          "percent": -0.8668793799260975
+        },
+        "mean_queue": {
+          "difference": -0.19833333333328795,
+          "percent": -0.866879379926082
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 6.122448979591836
+        },
+        "throughput_vph": {
+          "difference": 36.0,
+          "percent": 6.122448979591836
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 127,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 94,
+      "schedule_sha256": "931672d2be4218395015cfb3554e49ea4a2d12d6e7899bff0a095b37340fcf57",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 45,
+        "inserted_vehicles": 89,
+        "in_network_at_end": 44,
+        "not_inserted": 5,
+        "incomplete_trips": 49,
+        "stopped_vehicle_seconds": 5560.600000000011,
+        "stopped_s_per_arrival": 59.15531914893629,
+        "mean_queue": 18.53533333333337,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 1455,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 50,
+        "inserted_vehicles": 93,
+        "in_network_at_end": 43,
+        "not_inserted": 1,
+        "incomplete_trips": 44,
+        "stopped_vehicle_seconds": 5059.299999999981,
+        "stopped_s_per_arrival": 53.82234042553171,
+        "mean_queue": 16.86433333333327,
+        "throughput_vph": 600.0,
+        "safety_violations": 0,
+        "occupied_steps": 1561,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -5.33297872340458,
+          "percent": -9.015214185520078
+        },
+        "mean_queue": {
+          "difference": -1.6710000000000989,
+          "percent": -9.015214185520064
+        },
+        "completed_trips": {
+          "difference": 5,
+          "percent": 11.11111111111111
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 11.11111111111111
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 173,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 105,
+      "schedule_sha256": "0d2132f9f2780ab3a99a6e96b8b80414eb5be5dd98ead6d6c0d5d2fd3deaac5f",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 44,
+        "inserted_vehicles": 92,
+        "in_network_at_end": 48,
+        "not_inserted": 13,
+        "incomplete_trips": 61,
+        "stopped_vehicle_seconds": 6624.099999999986,
+        "stopped_s_per_arrival": 63.08666666666653,
+        "mean_queue": 22.080333333333286,
+        "throughput_vph": 528.0,
+        "safety_violations": 0,
+        "occupied_steps": 1419,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 52,
+        "inserted_vehicles": 100,
+        "in_network_at_end": 48,
+        "not_inserted": 5,
+        "incomplete_trips": 53,
+        "stopped_vehicle_seconds": 5760.699999999979,
+        "stopped_s_per_arrival": 54.86380952380932,
+        "mean_queue": 19.202333333333264,
+        "throughput_vph": 624.0,
+        "safety_violations": 0,
+        "occupied_steps": 1603,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -8.222857142857208,
+          "percent": -13.03422351715718
+        },
+        "mean_queue": {
+          "difference": -2.8780000000000214,
+          "percent": -13.034223517157171
+        },
+        "completed_trips": {
+          "difference": 8,
+          "percent": 18.181818181818183
+        },
+        "throughput_vph": {
+          "difference": 96.0,
+          "percent": 18.181818181818183
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 211,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 89,
+      "schedule_sha256": "1b04b0dee1aae7c002f29e269425dc68f13cb99260fee1ebf8fbbf612864d212",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 45,
+        "inserted_vehicles": 89,
+        "in_network_at_end": 44,
+        "not_inserted": 0,
+        "incomplete_trips": 44,
+        "stopped_vehicle_seconds": 5096.600000000001,
+        "stopped_s_per_arrival": 57.265168539325856,
+        "mean_queue": 16.98866666666667,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 1445,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 52,
+        "inserted_vehicles": 89,
+        "in_network_at_end": 37,
+        "not_inserted": 0,
+        "incomplete_trips": 37,
+        "stopped_vehicle_seconds": 4112.199999999985,
+        "stopped_s_per_arrival": 46.204494382022304,
+        "mean_queue": 13.707333333333285,
+        "throughput_vph": 624.0,
+        "safety_violations": 0,
+        "occupied_steps": 1633,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -11.060674157303552,
+          "percent": -19.314837342542397
+        },
+        "mean_queue": {
+          "difference": -3.281333333333386,
+          "percent": -19.31483734254239
+        },
+        "completed_trips": {
+          "difference": 7,
+          "percent": 15.555555555555555
+        },
+        "throughput_vph": {
+          "difference": 84.0,
+          "percent": 15.555555555555555
+        }
+      }
+    },
+    {
+      "scenario": "Balanced",
+      "seed": 277,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 300.0,
+        "south": 300.0,
+        "east": 300.0,
+        "west": 300.0
+      },
+      "scheduled_arrivals": 110,
+      "schedule_sha256": "e7becd6b1fcf435a96a02e91c959396056d883785fe2351b2f66a8b5ee5f96bb",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 49,
+        "inserted_vehicles": 103,
+        "in_network_at_end": 54,
+        "not_inserted": 7,
+        "incomplete_trips": 61,
+        "stopped_vehicle_seconds": 6176.900000000001,
+        "stopped_s_per_arrival": 56.153636363636366,
+        "mean_queue": 20.58966666666667,
+        "throughput_vph": 588.0,
+        "safety_violations": 0,
+        "occupied_steps": 1578,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 53,
+        "inserted_vehicles": 107,
+        "in_network_at_end": 54,
+        "not_inserted": 3,
+        "incomplete_trips": 57,
+        "stopped_vehicle_seconds": 5703.000000000006,
+        "stopped_s_per_arrival": 51.8454545454546,
+        "mean_queue": 19.010000000000023,
+        "throughput_vph": 636.0,
+        "safety_violations": 0,
+        "occupied_steps": 1673,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -4.308181818181765,
+          "percent": -7.672133270734416
+        },
+        "mean_queue": {
+          "difference": -1.5796666666666468,
+          "percent": -7.672133270734413
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 8.16326530612245
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 8.16326530612245
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 7,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 52,
+      "schedule_sha256": "16925568e0734673d3674d25c080c1f34856fbbcfa4a2359919225e67c698944",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 16,
+        "inserted_vehicles": 50,
+        "in_network_at_end": 34,
+        "not_inserted": 2,
+        "incomplete_trips": 36,
+        "stopped_vehicle_seconds": 1437.5000000000025,
+        "stopped_s_per_arrival": 27.644230769230816,
+        "mean_queue": 11.979166666666687,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 493,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 52,
+        "in_network_at_end": 35,
+        "not_inserted": 0,
+        "incomplete_trips": 35,
+        "stopped_vehicle_seconds": 1230.700000000002,
+        "stopped_s_per_arrival": 23.667307692307734,
+        "mean_queue": 10.255833333333351,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 588,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.9769230769230823,
+          "percent": -14.386086956521735
+        },
+        "mean_queue": {
+          "difference": -1.7233333333333363,
+          "percent": -14.386086956521739
+        },
+        "completed_trips": {
+          "difference": 1,
+          "percent": 6.25
+        },
+        "throughput_vph": {
+          "difference": 30.0,
+          "percent": 6.25
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 19,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 52,
+      "schedule_sha256": "7ce58844d5463aceb2b546d5c8f754c656ef3c9ead19360c43e7c22f6fbbb454",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 12,
+        "inserted_vehicles": 47,
+        "in_network_at_end": 35,
+        "not_inserted": 5,
+        "incomplete_trips": 40,
+        "stopped_vehicle_seconds": 1351.8999999999958,
+        "stopped_s_per_arrival": 25.99807692307684,
+        "mean_queue": 11.265833333333298,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 379,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 15,
+        "inserted_vehicles": 50,
+        "in_network_at_end": 35,
+        "not_inserted": 2,
+        "incomplete_trips": 37,
+        "stopped_vehicle_seconds": 1125.800000000001,
+        "stopped_s_per_arrival": 21.65000000000002,
+        "mean_queue": 9.381666666666677,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 512,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -4.348076923076821,
+          "percent": -16.72460980841744
+        },
+        "mean_queue": {
+          "difference": -1.884166666666621,
+          "percent": -16.72460980841743
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 25.0
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 25.0
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 31,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 36,
+      "schedule_sha256": "511663f787909e09a084a062a3bc7f680de7872c75ab10e7613d875efe89d4b3",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 12,
+        "inserted_vehicles": 36,
+        "in_network_at_end": 24,
+        "not_inserted": 0,
+        "incomplete_trips": 24,
+        "stopped_vehicle_seconds": 1033.899999999999,
+        "stopped_s_per_arrival": 28.719444444444417,
+        "mean_queue": 8.615833333333324,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 377,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 13,
+        "inserted_vehicles": 36,
+        "in_network_at_end": 23,
+        "not_inserted": 0,
+        "incomplete_trips": 23,
+        "stopped_vehicle_seconds": 845.7999999999984,
+        "stopped_s_per_arrival": 23.494444444444397,
+        "mean_queue": 7.04833333333332,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 471,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -5.225000000000019,
+          "percent": -18.193248863526538
+        },
+        "mean_queue": {
+          "difference": -1.5675000000000043,
+          "percent": -18.193248863526524
+        },
+        "completed_trips": {
+          "difference": 1,
+          "percent": 8.333333333333334
+        },
+        "throughput_vph": {
+          "difference": 30.0,
+          "percent": 8.333333333333334
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 47,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 46,
+      "schedule_sha256": "a8e9c68becc980297ea1cf1279aed9b2e2ce19331305bf2008c41fe5540ac7d9",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 16,
+        "inserted_vehicles": 46,
+        "in_network_at_end": 30,
+        "not_inserted": 0,
+        "incomplete_trips": 30,
+        "stopped_vehicle_seconds": 1477.6000000000035,
+        "stopped_s_per_arrival": 32.12173913043486,
+        "mean_queue": 12.313333333333363,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 499,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 19,
+        "inserted_vehicles": 46,
+        "in_network_at_end": 27,
+        "not_inserted": 0,
+        "incomplete_trips": 27,
+        "stopped_vehicle_seconds": 1352.6000000000001,
+        "stopped_s_per_arrival": 29.40434782608696,
+        "mean_queue": 11.271666666666668,
+        "throughput_vph": 570.0,
+        "safety_violations": 0,
+        "occupied_steps": 612,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.7173913043479025,
+          "percent": -8.459664320519979
+        },
+        "mean_queue": {
+          "difference": -1.0416666666666945,
+          "percent": -8.459664320519966
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 18.75
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 18.75
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 73,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 43,
+      "schedule_sha256": "c5d73b58759d65a9ca12099c0c774ac29da70fd477edc1aac33a82bf87b1f60e",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 13,
+        "inserted_vehicles": 41,
+        "in_network_at_end": 28,
+        "not_inserted": 2,
+        "incomplete_trips": 30,
+        "stopped_vehicle_seconds": 959.7000000000023,
+        "stopped_s_per_arrival": 22.318604651162843,
+        "mean_queue": 7.997500000000019,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 430,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 14,
+        "inserted_vehicles": 43,
+        "in_network_at_end": 29,
+        "not_inserted": 0,
+        "incomplete_trips": 29,
+        "stopped_vehicle_seconds": 836.6999999999977,
+        "stopped_s_per_arrival": 19.458139534883667,
+        "mean_queue": 6.972499999999981,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 506,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.860465116279176,
+          "percent": -12.816505157862277
+        },
+        "mean_queue": {
+          "difference": -1.0250000000000385,
+          "percent": -12.816505157862283
+        },
+        "completed_trips": {
+          "difference": 1,
+          "percent": 7.6923076923076925
+        },
+        "throughput_vph": {
+          "difference": 30.0,
+          "percent": 7.6923076923076925
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 101,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 62,
+      "schedule_sha256": "dddbd2fef6cb5cf2525d11c7b2f8919a4f51eb9e0281186b998660fe6e2e230f",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 17,
+        "inserted_vehicles": 50,
+        "in_network_at_end": 33,
+        "not_inserted": 12,
+        "incomplete_trips": 45,
+        "stopped_vehicle_seconds": 1506.8999999999937,
+        "stopped_s_per_arrival": 24.30483870967732,
+        "mean_queue": 12.557499999999948,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 552,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 19,
+        "inserted_vehicles": 55,
+        "in_network_at_end": 36,
+        "not_inserted": 7,
+        "incomplete_trips": 43,
+        "stopped_vehicle_seconds": 1286.5000000000002,
+        "stopped_s_per_arrival": 20.750000000000004,
+        "mean_queue": 10.720833333333335,
+        "throughput_vph": 570.0,
+        "safety_violations": 0,
+        "occupied_steps": 645,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.554838709677316,
+          "percent": -14.626053487291426
+        },
+        "mean_queue": {
+          "difference": -1.8366666666666127,
+          "percent": -14.626053487291424
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 11.764705882352942
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 11.764705882352942
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 127,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 51,
+      "schedule_sha256": "f381b7bf84709d6629959d75537896c2d41b7df28ef35d2cb73cd7c67c37b690",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 13,
+        "inserted_vehicles": 47,
+        "in_network_at_end": 34,
+        "not_inserted": 4,
+        "incomplete_trips": 38,
+        "stopped_vehicle_seconds": 1155.7000000000012,
+        "stopped_s_per_arrival": 22.660784313725514,
+        "mean_queue": 9.630833333333344,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 432,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 16,
+        "inserted_vehicles": 51,
+        "in_network_at_end": 35,
+        "not_inserted": 0,
+        "incomplete_trips": 35,
+        "stopped_vehicle_seconds": 882.9999999999994,
+        "stopped_s_per_arrival": 17.313725490196067,
+        "mean_queue": 7.358333333333329,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 555,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -5.347058823529448,
+          "percent": -23.59608895041979
+        },
+        "mean_queue": {
+          "difference": -2.272500000000015,
+          "percent": -23.59608895041979
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 23.076923076923077
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 23.076923076923077
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 173,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 60,
+      "schedule_sha256": "2eeca1364fd5004f4eb2f470ef8d7bfe277bbe38dc6be3fa7fca0376d4d409ff",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 13,
+        "inserted_vehicles": 46,
+        "in_network_at_end": 33,
+        "not_inserted": 14,
+        "incomplete_trips": 47,
+        "stopped_vehicle_seconds": 1663.2999999999986,
+        "stopped_s_per_arrival": 27.721666666666643,
+        "mean_queue": 13.860833333333321,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 435,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 20,
+        "inserted_vehicles": 54,
+        "in_network_at_end": 34,
+        "not_inserted": 6,
+        "incomplete_trips": 40,
+        "stopped_vehicle_seconds": 1104.9000000000021,
+        "stopped_s_per_arrival": 18.415000000000035,
+        "mean_queue": 9.207500000000017,
+        "throughput_vph": 600.0,
+        "safety_violations": 0,
+        "occupied_steps": 664,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -9.306666666666608,
+          "percent": -33.57181506643401
+        },
+        "mean_queue": {
+          "difference": -4.653333333333304,
+          "percent": -33.57181506643401
+        },
+        "completed_trips": {
+          "difference": 7,
+          "percent": 53.84615384615385
+        },
+        "throughput_vph": {
+          "difference": 210.0,
+          "percent": 53.84615384615385
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 211,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 42,
+      "schedule_sha256": "3cebbcdd6b6d8e3a9be68ffb47c5e9c921b7fa9f349c2bd0e89bf9e21cdf7df1",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 14,
+        "inserted_vehicles": 42,
+        "in_network_at_end": 28,
+        "not_inserted": 0,
+        "incomplete_trips": 28,
+        "stopped_vehicle_seconds": 1100.9999999999973,
+        "stopped_s_per_arrival": 26.214285714285648,
+        "mean_queue": 9.174999999999978,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 464,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 42,
+        "in_network_at_end": 25,
+        "not_inserted": 0,
+        "incomplete_trips": 25,
+        "stopped_vehicle_seconds": 809.9999999999973,
+        "stopped_s_per_arrival": 19.28571428571422,
+        "mean_queue": 6.749999999999977,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 602,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -6.928571428571427,
+          "percent": -26.43051771117172
+        },
+        "mean_queue": {
+          "difference": -2.4250000000000007,
+          "percent": -26.43051771117173
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 21.428571428571427
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 21.428571428571427
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 277,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 53,
+      "schedule_sha256": "23ad5e9d16da7947a6648ab44d36817043164092b83061886ce43ee27c7b6a0e",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 14,
+        "inserted_vehicles": 50,
+        "in_network_at_end": 36,
+        "not_inserted": 3,
+        "incomplete_trips": 39,
+        "stopped_vehicle_seconds": 1467.5999999999979,
+        "stopped_s_per_arrival": 27.69056603773581,
+        "mean_queue": 12.229999999999983,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 463,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 20,
+        "inserted_vehicles": 53,
+        "in_network_at_end": 33,
+        "not_inserted": 0,
+        "incomplete_trips": 33,
+        "stopped_vehicle_seconds": 1175.7999999999993,
+        "stopped_s_per_arrival": 22.184905660377346,
+        "mean_queue": 9.798333333333327,
+        "throughput_vph": 600.0,
+        "safety_violations": 0,
+        "occupied_steps": 644,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -5.505660377358463,
+          "percent": -19.88280185336597
+        },
+        "mean_queue": {
+          "difference": -2.431666666666656,
+          "percent": -19.882801853365983
+        },
+        "completed_trips": {
+          "difference": 6,
+          "percent": 42.857142857142854
+        },
+        "throughput_vph": {
+          "difference": 180.0,
+          "percent": 42.857142857142854
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 7,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 142,
+      "schedule_sha256": "67b4c37854dabf02bafb210cb9e5c8acb148350b2c0445c5bbca8e533eb1a768",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 47,
+        "inserted_vehicles": 87,
+        "in_network_at_end": 40,
+        "not_inserted": 55,
+        "incomplete_trips": 95,
+        "stopped_vehicle_seconds": 5599.099999999966,
+        "stopped_s_per_arrival": 39.4302816901406,
+        "mean_queue": 18.663666666666554,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1527,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 49,
+        "inserted_vehicles": 98,
+        "in_network_at_end": 49,
+        "not_inserted": 44,
+        "incomplete_trips": 93,
+        "stopped_vehicle_seconds": 5860.600000000002,
+        "stopped_s_per_arrival": 41.27183098591551,
+        "mean_queue": 19.53533333333334,
+        "throughput_vph": 588.0,
+        "safety_violations": 0,
+        "occupied_steps": 1554,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": 1.8415492957749038,
+          "percent": 4.670393456091835
+        },
+        "mean_queue": {
+          "difference": 0.8716666666667869,
+          "percent": 4.67039345609183
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 4.25531914893617
+        },
+        "throughput_vph": {
+          "difference": 24.0,
+          "percent": 4.25531914893617
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 19,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 126,
+      "schedule_sha256": "0791048905d691ae67310e9223b9bfdbb3a43566eb61e40111b8a82fe4d79147",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 44,
+        "inserted_vehicles": 85,
+        "in_network_at_end": 41,
+        "not_inserted": 41,
+        "incomplete_trips": 82,
+        "stopped_vehicle_seconds": 6245.599999999999,
+        "stopped_s_per_arrival": 49.56825396825396,
+        "mean_queue": 20.818666666666665,
+        "throughput_vph": 528.0,
+        "safety_violations": 0,
+        "occupied_steps": 1425,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 94,
+        "in_network_at_end": 46,
+        "not_inserted": 32,
+        "incomplete_trips": 78,
+        "stopped_vehicle_seconds": 6198.799999999995,
+        "stopped_s_per_arrival": 49.19682539682535,
+        "mean_queue": 20.66266666666665,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1505,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -0.3714285714286092,
+          "percent": -0.7493275265787877
+        },
+        "mean_queue": {
+          "difference": -0.15600000000001657,
+          "percent": -0.7493275265787911
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 9.090909090909092
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 9.090909090909092
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 31,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 117,
+      "schedule_sha256": "eaddeffe73c66f9263382eb3d6af0387bde445a696d0a2a0f4ee15478365bcff",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 41,
+        "inserted_vehicles": 82,
+        "in_network_at_end": 41,
+        "not_inserted": 35,
+        "incomplete_trips": 76,
+        "stopped_vehicle_seconds": 5430.400000000043,
+        "stopped_s_per_arrival": 46.41367521367558,
+        "mean_queue": 18.10133333333348,
+        "throughput_vph": 492.0,
+        "safety_violations": 0,
+        "occupied_steps": 1351,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 45,
+        "inserted_vehicles": 91,
+        "in_network_at_end": 46,
+        "not_inserted": 26,
+        "incomplete_trips": 72,
+        "stopped_vehicle_seconds": 5238.200000000024,
+        "stopped_s_per_arrival": 44.77094017094038,
+        "mean_queue": 17.460666666666746,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 1443,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -1.6427350427352039,
+          "percent": -3.539334119033908
+        },
+        "mean_queue": {
+          "difference": -0.640666666666732,
+          "percent": -3.539334119033921
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 9.75609756097561
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 9.75609756097561
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 47,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 113,
+      "schedule_sha256": "bd6f78acb1ad6dd5c83b5f69c8a268e8388c8a0c4452760e91dbf271ea7b9b0a",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 44,
+        "inserted_vehicles": 79,
+        "in_network_at_end": 35,
+        "not_inserted": 34,
+        "incomplete_trips": 69,
+        "stopped_vehicle_seconds": 5576.400000000015,
+        "stopped_s_per_arrival": 49.34867256637182,
+        "mean_queue": 18.58800000000005,
+        "throughput_vph": 528.0,
+        "safety_violations": 0,
+        "occupied_steps": 1432,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 51,
+        "inserted_vehicles": 91,
+        "in_network_at_end": 40,
+        "not_inserted": 22,
+        "incomplete_trips": 62,
+        "stopped_vehicle_seconds": 5416.900000000032,
+        "stopped_s_per_arrival": 47.937168141593204,
+        "mean_queue": 18.05633333333344,
+        "throughput_vph": 612.0,
+        "safety_violations": 0,
+        "occupied_steps": 1594,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -1.411504424778613,
+          "percent": -2.8602682734377525
+        },
+        "mean_queue": {
+          "difference": -0.5316666666666094,
+          "percent": -2.860268273437745
+        },
+        "completed_trips": {
+          "difference": 7,
+          "percent": 15.909090909090908
+        },
+        "throughput_vph": {
+          "difference": 84.0,
+          "percent": 15.909090909090908
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 73,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 109,
+      "schedule_sha256": "ce6ca98c10ff7e0cba1027590dd6a7b0981718d159833b0345621b0233bbed2d",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 44,
+        "inserted_vehicles": 78,
+        "in_network_at_end": 34,
+        "not_inserted": 31,
+        "incomplete_trips": 65,
+        "stopped_vehicle_seconds": 4779.1000000000495,
+        "stopped_s_per_arrival": 43.84495412844082,
+        "mean_queue": 15.930333333333499,
+        "throughput_vph": 528.0,
+        "safety_violations": 0,
+        "occupied_steps": 1425,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 47,
+        "inserted_vehicles": 85,
+        "in_network_at_end": 38,
+        "not_inserted": 24,
+        "incomplete_trips": 62,
+        "stopped_vehicle_seconds": 4741.599999999997,
+        "stopped_s_per_arrival": 43.50091743119263,
+        "mean_queue": 15.805333333333323,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1476,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -0.3440366972481854,
+          "percent": -0.7846665690203558
+        },
+        "mean_queue": {
+          "difference": -0.12500000000017586,
+          "percent": -0.7846665690203672
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 6.818181818181818
+        },
+        "throughput_vph": {
+          "difference": 36.0,
+          "percent": 6.818181818181818
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 101,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 155,
+      "schedule_sha256": "3b27a2e8e10a3e9f50f7d31929bf8b7a1a95ba8132bf5b4bece6e309693a2e3b",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 50,
+        "inserted_vehicles": 86,
+        "in_network_at_end": 36,
+        "not_inserted": 69,
+        "incomplete_trips": 105,
+        "stopped_vehicle_seconds": 5926.400000000017,
+        "stopped_s_per_arrival": 38.234838709677526,
+        "mean_queue": 19.754666666666722,
+        "throughput_vph": 600.0,
+        "safety_violations": 0,
+        "occupied_steps": 1607,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 52,
+        "inserted_vehicles": 97,
+        "in_network_at_end": 45,
+        "not_inserted": 58,
+        "incomplete_trips": 103,
+        "stopped_vehicle_seconds": 6346.499999999979,
+        "stopped_s_per_arrival": 40.945161290322446,
+        "mean_queue": 21.15499999999993,
+        "throughput_vph": 624.0,
+        "safety_violations": 0,
+        "occupied_steps": 1631,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": 2.7103225806449203,
+          "percent": 7.08862041036652
+        },
+        "mean_queue": {
+          "difference": 1.400333333333208,
+          "percent": 7.0886204103665165
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 4.0
+        },
+        "throughput_vph": {
+          "difference": 24.0,
+          "percent": 4.0
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 127,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 120,
+      "schedule_sha256": "1aa575a8c3f4805dab94ab4a75b8d233c053cf87080b60adbf8e97d76b784473",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 44,
+        "inserted_vehicles": 80,
+        "in_network_at_end": 36,
+        "not_inserted": 40,
+        "incomplete_trips": 76,
+        "stopped_vehicle_seconds": 5727.599999999988,
+        "stopped_s_per_arrival": 47.7299999999999,
+        "mean_queue": 19.09199999999996,
+        "throughput_vph": 528.0,
+        "safety_violations": 0,
+        "occupied_steps": 1423,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 49,
+        "inserted_vehicles": 92,
+        "in_network_at_end": 43,
+        "not_inserted": 28,
+        "incomplete_trips": 71,
+        "stopped_vehicle_seconds": 5744.200000000002,
+        "stopped_s_per_arrival": 47.86833333333335,
+        "mean_queue": 19.14733333333334,
+        "throughput_vph": 588.0,
+        "safety_violations": 0,
+        "occupied_steps": 1546,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": 0.1383333333334491,
+          "percent": 0.2898247084296028
+        },
+        "mean_queue": {
+          "difference": 0.05533333333337964,
+          "percent": 0.2898247084296028
+        },
+        "completed_trips": {
+          "difference": 5,
+          "percent": 11.363636363636363
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 11.363636363636363
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 173,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 130,
+      "schedule_sha256": "da0c534bec16aa5b3a5c17493f5925241e8825941680fe86d1887d493ee7bab0",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 45,
+        "inserted_vehicles": 79,
+        "in_network_at_end": 34,
+        "not_inserted": 51,
+        "incomplete_trips": 85,
+        "stopped_vehicle_seconds": 5749.699999999983,
+        "stopped_s_per_arrival": 44.22846153846141,
+        "mean_queue": 19.16566666666661,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 1449,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 52,
+        "inserted_vehicles": 96,
+        "in_network_at_end": 44,
+        "not_inserted": 34,
+        "incomplete_trips": 78,
+        "stopped_vehicle_seconds": 5729.900000000012,
+        "stopped_s_per_arrival": 44.07615384615394,
+        "mean_queue": 19.099666666666707,
+        "throughput_vph": 624.0,
+        "safety_violations": 0,
+        "occupied_steps": 1635,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -0.15230769230746688,
+          "percent": -0.34436579299738684
+        },
+        "mean_queue": {
+          "difference": -0.06599999999990303,
+          "percent": -0.34436579299739056
+        },
+        "completed_trips": {
+          "difference": 7,
+          "percent": 15.555555555555555
+        },
+        "throughput_vph": {
+          "difference": 84.0,
+          "percent": 15.555555555555555
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 211,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 122,
+      "schedule_sha256": "0dc9e76d564126f377363be31950281894c7d1e684d5447c59326e8e8ad62e93",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 46,
+        "inserted_vehicles": 83,
+        "in_network_at_end": 37,
+        "not_inserted": 39,
+        "incomplete_trips": 76,
+        "stopped_vehicle_seconds": 5566.200000000012,
+        "stopped_s_per_arrival": 45.62459016393452,
+        "mean_queue": 18.554000000000038,
+        "throughput_vph": 552.0,
+        "safety_violations": 0,
+        "occupied_steps": 1486,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 50,
+        "inserted_vehicles": 93,
+        "in_network_at_end": 43,
+        "not_inserted": 29,
+        "incomplete_trips": 72,
+        "stopped_vehicle_seconds": 5120.599999999968,
+        "stopped_s_per_arrival": 41.972131147540715,
+        "mean_queue": 17.06866666666656,
+        "throughput_vph": 600.0,
+        "safety_violations": 0,
+        "occupied_steps": 1586,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.6524590163938058,
+          "percent": -8.005461535698382
+        },
+        "mean_queue": {
+          "difference": -1.4853333333334788,
+          "percent": -8.005461535698371
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 8.695652173913043
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 8.695652173913043
+        }
+      }
+    },
+    {
+      "scenario": "NS-heavy",
+      "seed": 277,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 600.0,
+        "south": 540.0,
+        "east": 180.0,
+        "west": 180.0
+      },
+      "scheduled_arrivals": 123,
+      "schedule_sha256": "f4e7b00810819c8ffabf6fc2897ba82eeb21ddad0755f1bdccd359d6292b768f",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 45,
+        "inserted_vehicles": 85,
+        "in_network_at_end": 40,
+        "not_inserted": 38,
+        "incomplete_trips": 78,
+        "stopped_vehicle_seconds": 6669.800000000019,
+        "stopped_s_per_arrival": 54.22601626016276,
+        "mean_queue": 22.23266666666673,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 1455,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 52,
+        "inserted_vehicles": 95,
+        "in_network_at_end": 43,
+        "not_inserted": 28,
+        "incomplete_trips": 71,
+        "stopped_vehicle_seconds": 6377.200000000029,
+        "stopped_s_per_arrival": 51.847154471544954,
+        "mean_queue": 21.25733333333343,
+        "throughput_vph": 624.0,
+        "safety_violations": 0,
+        "occupied_steps": 1614,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.3788617886178045,
+          "percent": -4.386938139074472
+        },
+        "mean_queue": {
+          "difference": -0.9753333333332996,
+          "percent": -4.386938139074471
+        },
+        "completed_trips": {
+          "difference": 7,
+          "percent": 15.555555555555555
+        },
+        "throughput_vph": {
+          "difference": 84.0,
+          "percent": 15.555555555555555
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 7,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 60,
+      "schedule_sha256": "f6028c0c2bc73a9dfc685011fffac740a816a5bdb54b3805258e61bde1313c7d",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 15,
+        "inserted_vehicles": 51,
+        "in_network_at_end": 36,
+        "not_inserted": 9,
+        "incomplete_trips": 45,
+        "stopped_vehicle_seconds": 1503.6,
+        "stopped_s_per_arrival": 25.06,
+        "mean_queue": 12.53,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 513,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 54,
+        "in_network_at_end": 37,
+        "not_inserted": 6,
+        "incomplete_trips": 43,
+        "stopped_vehicle_seconds": 1277.0999999999979,
+        "stopped_s_per_arrival": 21.284999999999965,
+        "mean_queue": 10.642499999999982,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 565,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.775000000000034,
+          "percent": -15.06384676775752
+        },
+        "mean_queue": {
+          "difference": -1.887500000000017,
+          "percent": -15.06384676775752
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 13.333333333333334
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 13.333333333333334
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 19,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 50,
+      "schedule_sha256": "2e23933f0862fe58cf4af8be48566340222be7e80808a016e37052feb33c677a",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 12,
+        "inserted_vehicles": 41,
+        "in_network_at_end": 29,
+        "not_inserted": 9,
+        "incomplete_trips": 38,
+        "stopped_vehicle_seconds": 1286.300000000004,
+        "stopped_s_per_arrival": 25.72600000000008,
+        "mean_queue": 10.7191666666667,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 431,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 14,
+        "inserted_vehicles": 46,
+        "in_network_at_end": 32,
+        "not_inserted": 4,
+        "incomplete_trips": 36,
+        "stopped_vehicle_seconds": 1035.0000000000005,
+        "stopped_s_per_arrival": 20.70000000000001,
+        "mean_queue": 8.625000000000004,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 493,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -5.026000000000071,
+          "percent": -19.53665552359502
+        },
+        "mean_queue": {
+          "difference": -2.0941666666666965,
+          "percent": -19.536655523595023
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 16.666666666666668
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 16.666666666666668
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 31,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 44,
+      "schedule_sha256": "73ac6e5e3ca35fae2abece4096c1977141a9b4a9880d240a766cd124cfe74adb",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 10,
+        "inserted_vehicles": 41,
+        "in_network_at_end": 31,
+        "not_inserted": 3,
+        "incomplete_trips": 34,
+        "stopped_vehicle_seconds": 1260.800000000004,
+        "stopped_s_per_arrival": 28.654545454545545,
+        "mean_queue": 10.5066666666667,
+        "throughput_vph": 300.0,
+        "safety_violations": 0,
+        "occupied_steps": 370,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 15,
+        "inserted_vehicles": 42,
+        "in_network_at_end": 27,
+        "not_inserted": 2,
+        "incomplete_trips": 29,
+        "stopped_vehicle_seconds": 889.8999999999994,
+        "stopped_s_per_arrival": 20.224999999999987,
+        "mean_queue": 7.415833333333328,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 525,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -8.429545454545558,
+          "percent": -29.417829949238843
+        },
+        "mean_queue": {
+          "difference": -3.0908333333333715,
+          "percent": -29.417829949238847
+        },
+        "completed_trips": {
+          "difference": 5,
+          "percent": 50.0
+        },
+        "throughput_vph": {
+          "difference": 150.0,
+          "percent": 50.0
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 47,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 56,
+      "schedule_sha256": "4ae7e7b292e37d4d85741af6cea137504a2dbe7e355827273f680af56d8b53a0",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 14,
+        "inserted_vehicles": 49,
+        "in_network_at_end": 35,
+        "not_inserted": 7,
+        "incomplete_trips": 42,
+        "stopped_vehicle_seconds": 1494.499999999997,
+        "stopped_s_per_arrival": 26.687499999999947,
+        "mean_queue": 12.454166666666643,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 497,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 16,
+        "inserted_vehicles": 53,
+        "in_network_at_end": 37,
+        "not_inserted": 3,
+        "incomplete_trips": 40,
+        "stopped_vehicle_seconds": 1296.8999999999953,
+        "stopped_s_per_arrival": 23.158928571428486,
+        "mean_queue": 10.80749999999996,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 557,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.5285714285714604,
+          "percent": -13.221813315490277
+        },
+        "mean_queue": {
+          "difference": -1.6466666666666825,
+          "percent": -13.221813315490284
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 14.285714285714286
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 14.285714285714286
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 73,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 40,
+      "schedule_sha256": "e7f9c4d92bf0502b1c85590f5d96883146671356e39e05b41f008c7d986b1624",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 11,
+        "inserted_vehicles": 37,
+        "in_network_at_end": 26,
+        "not_inserted": 3,
+        "incomplete_trips": 29,
+        "stopped_vehicle_seconds": 1083.500000000006,
+        "stopped_s_per_arrival": 27.087500000000148,
+        "mean_queue": 9.029166666666717,
+        "throughput_vph": 330.0,
+        "safety_violations": 0,
+        "occupied_steps": 400,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 15,
+        "inserted_vehicles": 40,
+        "in_network_at_end": 25,
+        "not_inserted": 0,
+        "incomplete_trips": 25,
+        "stopped_vehicle_seconds": 803.1999999999999,
+        "stopped_s_per_arrival": 20.08,
+        "mean_queue": 6.6933333333333325,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 523,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -7.0075000000001495,
+          "percent": -25.869866174435113
+        },
+        "mean_queue": {
+          "difference": -2.335833333333384,
+          "percent": -25.86986617443512
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 36.36363636363637
+        },
+        "throughput_vph": {
+          "difference": 120.0,
+          "percent": 36.36363636363637
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 101,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 58,
+      "schedule_sha256": "8fbd9a08b0807564b417e2104d4af974ef2cba3047e646487d1540a25c7d035c",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 15,
+        "inserted_vehicles": 52,
+        "in_network_at_end": 37,
+        "not_inserted": 6,
+        "incomplete_trips": 43,
+        "stopped_vehicle_seconds": 1892.6000000000072,
+        "stopped_s_per_arrival": 32.63103448275874,
+        "mean_queue": 15.771666666666727,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 520,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 15,
+        "inserted_vehicles": 53,
+        "in_network_at_end": 38,
+        "not_inserted": 5,
+        "incomplete_trips": 43,
+        "stopped_vehicle_seconds": 1866.3000000000031,
+        "stopped_s_per_arrival": 32.177586206896606,
+        "mean_queue": 15.552500000000027,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 503,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -0.45344827586213654,
+          "percent": -1.3896227412027804
+        },
+        "mean_queue": {
+          "difference": -0.21916666666670004,
+          "percent": -1.3896227412027848
+        },
+        "completed_trips": {
+          "difference": 0,
+          "percent": 0.0
+        },
+        "throughput_vph": {
+          "difference": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 127,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 50,
+      "schedule_sha256": "8237b9b747e4636a741d0830babee923940aac8563cadc9d4da7d6a712b35d04",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 13,
+        "inserted_vehicles": 45,
+        "in_network_at_end": 32,
+        "not_inserted": 5,
+        "incomplete_trips": 37,
+        "stopped_vehicle_seconds": 1335.4999999999986,
+        "stopped_s_per_arrival": 26.709999999999972,
+        "mean_queue": 11.129166666666656,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 458,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 16,
+        "inserted_vehicles": 46,
+        "in_network_at_end": 30,
+        "not_inserted": 4,
+        "incomplete_trips": 34,
+        "stopped_vehicle_seconds": 1039.6999999999973,
+        "stopped_s_per_arrival": 20.793999999999947,
+        "mean_queue": 8.664166666666643,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 577,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -5.916000000000025,
+          "percent": -22.149007862224003
+        },
+        "mean_queue": {
+          "difference": -2.4650000000000123,
+          "percent": -22.149007862224018
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 23.076923076923077
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 23.076923076923077
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 173,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 50,
+      "schedule_sha256": "cdeba14035078ce4a23755a08081dd2a3b6c699bbc3126bfa188d5c5e84fdac0",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 15,
+        "inserted_vehicles": 50,
+        "in_network_at_end": 35,
+        "not_inserted": 0,
+        "incomplete_trips": 35,
+        "stopped_vehicle_seconds": 1350.7000000000055,
+        "stopped_s_per_arrival": 27.01400000000011,
+        "mean_queue": 11.25583333333338,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 518,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 49,
+        "in_network_at_end": 32,
+        "not_inserted": 1,
+        "incomplete_trips": 33,
+        "stopped_vehicle_seconds": 1223.200000000001,
+        "stopped_s_per_arrival": 24.46400000000002,
+        "mean_queue": 10.19333333333334,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 569,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.5500000000000895,
+          "percent": -9.439549863034275
+        },
+        "mean_queue": {
+          "difference": -1.062500000000039,
+          "percent": -9.43954986303429
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 13.333333333333334
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 13.333333333333334
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 211,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 48,
+      "schedule_sha256": "d2a24d4bb18cbd306d30788b9f98645ad76af1d3608c74ae83d1e19fd1986279",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 15,
+        "inserted_vehicles": 45,
+        "in_network_at_end": 30,
+        "not_inserted": 3,
+        "incomplete_trips": 33,
+        "stopped_vehicle_seconds": 1462.499999999991,
+        "stopped_s_per_arrival": 30.46874999999981,
+        "mean_queue": 12.187499999999924,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 520,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 17,
+        "inserted_vehicles": 47,
+        "in_network_at_end": 30,
+        "not_inserted": 1,
+        "incomplete_trips": 31,
+        "stopped_vehicle_seconds": 1281.4999999999995,
+        "stopped_s_per_arrival": 26.697916666666657,
+        "mean_queue": 10.679166666666664,
+        "throughput_vph": 510.0,
+        "safety_violations": 0,
+        "occupied_steps": 575,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.7708333333331545,
+          "percent": -12.376068376067867
+        },
+        "mean_queue": {
+          "difference": -1.50833333333326,
+          "percent": -12.376068376067852
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 13.333333333333334
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 13.333333333333334
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 277,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 52,
+      "schedule_sha256": "c546ba5f68ad092785590045452e2d701596aafd8e3ead284eaf09cb4b778f76",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 16,
+        "inserted_vehicles": 51,
+        "in_network_at_end": 35,
+        "not_inserted": 1,
+        "incomplete_trips": 36,
+        "stopped_vehicle_seconds": 1539.3999999999994,
+        "stopped_s_per_arrival": 29.603846153846142,
+        "mean_queue": 12.828333333333328,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 551,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 18,
+        "inserted_vehicles": 52,
+        "in_network_at_end": 34,
+        "not_inserted": 0,
+        "incomplete_trips": 34,
+        "stopped_vehicle_seconds": 1318.599999999998,
+        "stopped_s_per_arrival": 25.357692307692272,
+        "mean_queue": 10.988333333333317,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 609,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -4.24615384615387,
+          "percent": -14.343250617123642
+        },
+        "mean_queue": {
+          "difference": -1.8400000000000105,
+          "percent": -14.343250617123642
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 12.5
+        },
+        "throughput_vph": {
+          "difference": 60.0,
+          "percent": 12.5
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 7,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 133,
+      "schedule_sha256": "64429ce9aea1250673dba060180fb8a70e6c326de721b3d1eddfb56d4a727434",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 47,
+        "inserted_vehicles": 84,
+        "in_network_at_end": 37,
+        "not_inserted": 49,
+        "incomplete_trips": 86,
+        "stopped_vehicle_seconds": 6116.400000000028,
+        "stopped_s_per_arrival": 45.98796992481224,
+        "mean_queue": 20.388000000000094,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1513,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 50,
+        "inserted_vehicles": 92,
+        "in_network_at_end": 42,
+        "not_inserted": 41,
+        "incomplete_trips": 83,
+        "stopped_vehicle_seconds": 5970.200000000013,
+        "stopped_s_per_arrival": 44.88872180451137,
+        "mean_queue": 19.90066666666671,
+        "throughput_vph": 600.0,
+        "safety_violations": 0,
+        "occupied_steps": 1566,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -1.0992481203008708,
+          "percent": -2.390294944738983
+        },
+        "mean_queue": {
+          "difference": -0.48733333333338535,
+          "percent": -2.3902949447389794
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 6.382978723404255
+        },
+        "throughput_vph": {
+          "difference": 36.0,
+          "percent": 6.382978723404255
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 19,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 127,
+      "schedule_sha256": "98ec9246c433c5463755c3a396bb605cbaa82b1a381ef3b4ad5578a8af515480",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 44,
+        "inserted_vehicles": 84,
+        "in_network_at_end": 40,
+        "not_inserted": 43,
+        "incomplete_trips": 83,
+        "stopped_vehicle_seconds": 5804.800000000008,
+        "stopped_s_per_arrival": 45.70708661417329,
+        "mean_queue": 19.349333333333362,
+        "throughput_vph": 528.0,
+        "safety_violations": 0,
+        "occupied_steps": 1365,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 47,
+        "inserted_vehicles": 93,
+        "in_network_at_end": 46,
+        "not_inserted": 34,
+        "incomplete_trips": 80,
+        "stopped_vehicle_seconds": 5789.500000000013,
+        "stopped_s_per_arrival": 45.58661417322845,
+        "mean_queue": 19.298333333333375,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1486,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -0.12047244094484455,
+          "percent": -0.2635749724365221
+        },
+        "mean_queue": {
+          "difference": -0.05099999999998772,
+          "percent": -0.2635749724365403
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 6.818181818181818
+        },
+        "throughput_vph": {
+          "difference": 36.0,
+          "percent": 6.818181818181818
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 31,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 109,
+      "schedule_sha256": "dcf773d7f6913b000c6f446279e250e1edb4b04407a79e0dd7f9f69fda73a687",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 41,
+        "inserted_vehicles": 73,
+        "in_network_at_end": 32,
+        "not_inserted": 36,
+        "incomplete_trips": 68,
+        "stopped_vehicle_seconds": 5236.000000000002,
+        "stopped_s_per_arrival": 48.03669724770644,
+        "mean_queue": 17.45333333333334,
+        "throughput_vph": 492.0,
+        "safety_violations": 0,
+        "occupied_steps": 1294,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 87,
+        "in_network_at_end": 39,
+        "not_inserted": 22,
+        "incomplete_trips": 61,
+        "stopped_vehicle_seconds": 4686.8000000000175,
+        "stopped_s_per_arrival": 42.99816513761484,
+        "mean_queue": 15.622666666666724,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1534,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -5.038532110091602,
+          "percent": -10.48892284186372
+        },
+        "mean_queue": {
+          "difference": -1.830666666666616,
+          "percent": -10.488922841863724
+        },
+        "completed_trips": {
+          "difference": 7,
+          "percent": 17.073170731707318
+        },
+        "throughput_vph": {
+          "difference": 84.0,
+          "percent": 17.073170731707318
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 47,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 118,
+      "schedule_sha256": "a2a95e7e0f8e63cb016632aee137303c96576f0eb5b960ed5fd909aae03f7ec2",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 45,
+        "inserted_vehicles": 85,
+        "in_network_at_end": 40,
+        "not_inserted": 33,
+        "incomplete_trips": 73,
+        "stopped_vehicle_seconds": 6548.699999999978,
+        "stopped_s_per_arrival": 55.49745762711846,
+        "mean_queue": 21.828999999999926,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 1453,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 49,
+        "inserted_vehicles": 91,
+        "in_network_at_end": 42,
+        "not_inserted": 27,
+        "incomplete_trips": 69,
+        "stopped_vehicle_seconds": 6208.699999999965,
+        "stopped_s_per_arrival": 52.61610169491496,
+        "mean_queue": 20.69566666666655,
+        "throughput_vph": 588.0,
+        "safety_violations": 0,
+        "occupied_steps": 1543,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.8813559322034976,
+          "percent": -5.191870142165832
+        },
+        "mean_queue": {
+          "difference": -1.1333333333333755,
+          "percent": -5.191870142165832
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 8.88888888888889
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 8.88888888888889
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 73,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 114,
+      "schedule_sha256": "588154eb3d6ac310cdc6e784473dd42979667d914d3a862383ab0b0d32cc08ef",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 40,
+        "inserted_vehicles": 75,
+        "in_network_at_end": 35,
+        "not_inserted": 39,
+        "incomplete_trips": 74,
+        "stopped_vehicle_seconds": 5017.5000000000655,
+        "stopped_s_per_arrival": 44.01315789473742,
+        "mean_queue": 16.725000000000218,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 1302,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 47,
+        "inserted_vehicles": 86,
+        "in_network_at_end": 39,
+        "not_inserted": 28,
+        "incomplete_trips": 67,
+        "stopped_vehicle_seconds": 4743.40000000001,
+        "stopped_s_per_arrival": 41.60877192982465,
+        "mean_queue": 15.811333333333366,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1489,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.4043859649127697,
+          "percent": -5.462879920280063
+        },
+        "mean_queue": {
+          "difference": -0.9136666666668525,
+          "percent": -5.462879920280063
+        },
+        "completed_trips": {
+          "difference": 7,
+          "percent": 17.5
+        },
+        "throughput_vph": {
+          "difference": 84.0,
+          "percent": 17.5
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 101,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 128,
+      "schedule_sha256": "67818f379a476068a01b30bae04a6ad1f68f389ce0096c3486077f5b5a028111",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 47,
+        "inserted_vehicles": 90,
+        "in_network_at_end": 43,
+        "not_inserted": 38,
+        "incomplete_trips": 81,
+        "stopped_vehicle_seconds": 6813.800000000014,
+        "stopped_s_per_arrival": 53.23281250000011,
+        "mean_queue": 22.712666666666713,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1511,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 95,
+        "in_network_at_end": 47,
+        "not_inserted": 33,
+        "incomplete_trips": 80,
+        "stopped_vehicle_seconds": 7002.09999999995,
+        "stopped_s_per_arrival": 54.70390624999961,
+        "mean_queue": 23.340333333333167,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1497,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": 1.471093749999504,
+          "percent": 2.763509348673811
+        },
+        "mean_queue": {
+          "difference": 0.6276666666664532,
+          "percent": 2.7635093486738027
+        },
+        "completed_trips": {
+          "difference": 1,
+          "percent": 2.127659574468085
+        },
+        "throughput_vph": {
+          "difference": 12.0,
+          "percent": 2.127659574468085
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 127,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 127,
+      "schedule_sha256": "102d94fa685b5930f610c942fb99225b02402721477b2c82de2877fa6cf74626",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 45,
+        "inserted_vehicles": 80,
+        "in_network_at_end": 35,
+        "not_inserted": 47,
+        "incomplete_trips": 82,
+        "stopped_vehicle_seconds": 5570.100000000008,
+        "stopped_s_per_arrival": 43.8590551181103,
+        "mean_queue": 18.567000000000025,
+        "throughput_vph": 540.0,
+        "safety_violations": 0,
+        "occupied_steps": 1392,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 49,
+        "inserted_vehicles": 92,
+        "in_network_at_end": 43,
+        "not_inserted": 35,
+        "incomplete_trips": 78,
+        "stopped_vehicle_seconds": 5421.599999999996,
+        "stopped_s_per_arrival": 42.689763779527524,
+        "mean_queue": 18.071999999999985,
+        "throughput_vph": 588.0,
+        "safety_violations": 0,
+        "occupied_steps": 1546,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -1.1692913385827737,
+          "percent": -2.6660203587011373
+        },
+        "mean_queue": {
+          "difference": -0.4950000000000401,
+          "percent": -2.6660203587011333
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 8.88888888888889
+        },
+        "throughput_vph": {
+          "difference": 48.0,
+          "percent": 8.88888888888889
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 173,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 120,
+      "schedule_sha256": "f8f60a9cd8ab25d6bb1983ed28bbf65749c227e30f2b6bb9d2611d5954376f23",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 47,
+        "inserted_vehicles": 92,
+        "in_network_at_end": 45,
+        "not_inserted": 28,
+        "incomplete_trips": 73,
+        "stopped_vehicle_seconds": 6555.200000000009,
+        "stopped_s_per_arrival": 54.62666666666674,
+        "mean_queue": 21.850666666666697,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1515,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 49,
+        "inserted_vehicles": 95,
+        "in_network_at_end": 46,
+        "not_inserted": 25,
+        "incomplete_trips": 71,
+        "stopped_vehicle_seconds": 6231.499999999996,
+        "stopped_s_per_arrival": 51.92916666666664,
+        "mean_queue": 20.771666666666654,
+        "throughput_vph": 588.0,
+        "safety_violations": 0,
+        "occupied_steps": 1555,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.6975000000001046,
+          "percent": -4.9380644373933995
+        },
+        "mean_queue": {
+          "difference": -1.0790000000000433,
+          "percent": -4.938064437393406
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 4.25531914893617
+        },
+        "throughput_vph": {
+          "difference": 24.0,
+          "percent": 4.25531914893617
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 211,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 125,
+      "schedule_sha256": "5b922abe00178e3357019c8b0f059ca8d06af9f3e9ab19e7e33805b01e7a8819",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 43,
+        "inserted_vehicles": 76,
+        "in_network_at_end": 33,
+        "not_inserted": 49,
+        "incomplete_trips": 82,
+        "stopped_vehicle_seconds": 5389.800000000069,
+        "stopped_s_per_arrival": 43.118400000000555,
+        "mean_queue": 17.966000000000232,
+        "throughput_vph": 516.0,
+        "safety_violations": 0,
+        "occupied_steps": 1388,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 51,
+        "inserted_vehicles": 88,
+        "in_network_at_end": 37,
+        "not_inserted": 37,
+        "incomplete_trips": 74,
+        "stopped_vehicle_seconds": 5126.6000000000095,
+        "stopped_s_per_arrival": 41.01280000000008,
+        "mean_queue": 17.088666666666697,
+        "throughput_vph": 612.0,
+        "safety_violations": 0,
+        "occupied_steps": 1607,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.1056000000004786,
+          "percent": -4.883298081562515
+        },
+        "mean_queue": {
+          "difference": -0.8773333333335351,
+          "percent": -4.883298081562528
+        },
+        "completed_trips": {
+          "difference": 8,
+          "percent": 18.6046511627907
+        },
+        "throughput_vph": {
+          "difference": 96.0,
+          "percent": 18.6046511627907
+        }
+      }
+    },
+    {
+      "scenario": "EW-heavy",
+      "seed": 277,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 180.0,
+        "south": 180.0,
+        "east": 540.0,
+        "west": 600.0
+      },
+      "scheduled_arrivals": 132,
+      "schedule_sha256": "03a59cfe06239ebcf9bba2420ce3462d4f628f08647abdc5c03d5a8e93507cfb",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 48,
+        "inserted_vehicles": 87,
+        "in_network_at_end": 39,
+        "not_inserted": 45,
+        "incomplete_trips": 84,
+        "stopped_vehicle_seconds": 6102.000000000011,
+        "stopped_s_per_arrival": 46.22727272727281,
+        "mean_queue": 20.340000000000035,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1542,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 50,
+        "inserted_vehicles": 95,
+        "in_network_at_end": 45,
+        "not_inserted": 37,
+        "incomplete_trips": 82,
+        "stopped_vehicle_seconds": 6161.9000000000015,
+        "stopped_s_per_arrival": 46.68106060606062,
+        "mean_queue": 20.539666666666673,
+        "throughput_vph": 600.0,
+        "safety_violations": 0,
+        "occupied_steps": 1559,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": 0.45378787878780713,
+          "percent": 0.9816453621761788
+        },
+        "mean_queue": {
+          "difference": 0.19966666666663713,
+          "percent": 0.9816453621761887
+        },
+        "completed_trips": {
+          "difference": 2,
+          "percent": 4.166666666666667
+        },
+        "throughput_vph": {
+          "difference": 24.0,
+          "percent": 4.166666666666667
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 7,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 40,
+      "schedule_sha256": "0fe52ee0cd7be393f21e7a87c763280135a91867ccdcb21038ae9f5ae857c616",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 12,
+        "inserted_vehicles": 28,
+        "in_network_at_end": 16,
+        "not_inserted": 12,
+        "incomplete_trips": 28,
+        "stopped_vehicle_seconds": 877.4999999999966,
+        "stopped_s_per_arrival": 21.937499999999915,
+        "mean_queue": 7.312499999999972,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 371,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 15,
+        "inserted_vehicles": 35,
+        "in_network_at_end": 20,
+        "not_inserted": 5,
+        "incomplete_trips": 25,
+        "stopped_vehicle_seconds": 697.1999999999955,
+        "stopped_s_per_arrival": 17.429999999999886,
+        "mean_queue": 5.809999999999962,
+        "throughput_vph": 450.0,
+        "safety_violations": 0,
+        "occupied_steps": 524,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -4.507500000000029,
+          "percent": -20.547008547008755
+        },
+        "mean_queue": {
+          "difference": -1.5025000000000093,
+          "percent": -20.547008547008755
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 25.0
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 25.0
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 19,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 43,
+      "schedule_sha256": "c41ba9411c5e2083074537d73da05fd2552cfb72b745dcb08db17ccd490ff596",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 8,
+        "inserted_vehicles": 29,
+        "in_network_at_end": 21,
+        "not_inserted": 14,
+        "incomplete_trips": 35,
+        "stopped_vehicle_seconds": 950.1999999999994,
+        "stopped_s_per_arrival": 22.097674418604637,
+        "mean_queue": 7.918333333333328,
+        "throughput_vph": 240.0,
+        "safety_violations": 0,
+        "occupied_steps": 257,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 14,
+        "inserted_vehicles": 35,
+        "in_network_at_end": 21,
+        "not_inserted": 8,
+        "incomplete_trips": 29,
+        "stopped_vehicle_seconds": 604.2,
+        "stopped_s_per_arrival": 14.051162790697676,
+        "mean_queue": 5.035,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 502,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -8.04651162790696,
+          "percent": -36.41338665544091
+        },
+        "mean_queue": {
+          "difference": -2.8833333333333275,
+          "percent": -36.41338665544091
+        },
+        "completed_trips": {
+          "difference": 6,
+          "percent": 75.0
+        },
+        "throughput_vph": {
+          "difference": 180.0,
+          "percent": 75.0
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 31,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 33,
+      "schedule_sha256": "8f5657f564b3f43b718995d7bb1ea8a3773668b523b9e2794f3e6a6bb6112d29",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 9,
+        "inserted_vehicles": 25,
+        "in_network_at_end": 16,
+        "not_inserted": 8,
+        "incomplete_trips": 24,
+        "stopped_vehicle_seconds": 1002.3000000000031,
+        "stopped_s_per_arrival": 30.372727272727367,
+        "mean_queue": 8.352500000000026,
+        "throughput_vph": 270.0,
+        "safety_violations": 0,
+        "occupied_steps": 288,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 14,
+        "inserted_vehicles": 31,
+        "in_network_at_end": 17,
+        "not_inserted": 2,
+        "incomplete_trips": 19,
+        "stopped_vehicle_seconds": 661.3000000000023,
+        "stopped_s_per_arrival": 20.03939393939401,
+        "mean_queue": 5.510833333333353,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 473,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -10.333333333333357,
+          "percent": -34.02174997505734
+        },
+        "mean_queue": {
+          "difference": -2.841666666666673,
+          "percent": -34.02174997505734
+        },
+        "completed_trips": {
+          "difference": 5,
+          "percent": 55.55555555555556
+        },
+        "throughput_vph": {
+          "difference": 150.0,
+          "percent": 55.55555555555556
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 47,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 43,
+      "schedule_sha256": "2d0e980eeaa208426a4c92f482844f22f7eca10182e4356de712d4be6c9d3062",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 12,
+        "inserted_vehicles": 34,
+        "in_network_at_end": 22,
+        "not_inserted": 9,
+        "incomplete_trips": 31,
+        "stopped_vehicle_seconds": 887.8000000000025,
+        "stopped_s_per_arrival": 20.646511627907035,
+        "mean_queue": 7.398333333333354,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 380,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 13,
+        "inserted_vehicles": 36,
+        "in_network_at_end": 23,
+        "not_inserted": 7,
+        "incomplete_trips": 30,
+        "stopped_vehicle_seconds": 828.0000000000025,
+        "stopped_s_per_arrival": 19.25581395348843,
+        "mean_queue": 6.900000000000021,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 484,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -1.390697674418604,
+          "percent": -6.735751295336765
+        },
+        "mean_queue": {
+          "difference": -0.4983333333333331,
+          "percent": -6.735751295336765
+        },
+        "completed_trips": {
+          "difference": 1,
+          "percent": 8.333333333333334
+        },
+        "throughput_vph": {
+          "difference": 30.0,
+          "percent": 8.333333333333334
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 73,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 37,
+      "schedule_sha256": "80d8d757cf2c56c5f5c1cd75ae2cb41ad4059f25cfed7c8020e62b44e28109ea",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 8,
+        "inserted_vehicles": 27,
+        "in_network_at_end": 19,
+        "not_inserted": 10,
+        "incomplete_trips": 29,
+        "stopped_vehicle_seconds": 906.2000000000007,
+        "stopped_s_per_arrival": 24.49189189189191,
+        "mean_queue": 7.551666666666673,
+        "throughput_vph": 240.0,
+        "safety_violations": 0,
+        "occupied_steps": 280,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 13,
+        "inserted_vehicles": 32,
+        "in_network_at_end": 19,
+        "not_inserted": 5,
+        "incomplete_trips": 24,
+        "stopped_vehicle_seconds": 552.3999999999992,
+        "stopped_s_per_arrival": 14.929729729729708,
+        "mean_queue": 4.603333333333326,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 488,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -9.562162162162203,
+          "percent": -39.04215404987875
+        },
+        "mean_queue": {
+          "difference": -2.9483333333333466,
+          "percent": -39.04215404987876
+        },
+        "completed_trips": {
+          "difference": 5,
+          "percent": 62.5
+        },
+        "throughput_vph": {
+          "difference": 150.0,
+          "percent": 62.5
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 101,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 60,
+      "schedule_sha256": "286dcb71db299409d42961bd03db420969051dc9a5196bc46a0023c02304933f",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 13,
+        "inserted_vehicles": 32,
+        "in_network_at_end": 19,
+        "not_inserted": 28,
+        "incomplete_trips": 47,
+        "stopped_vehicle_seconds": 1235.5000000000018,
+        "stopped_s_per_arrival": 20.591666666666697,
+        "mean_queue": 10.295833333333348,
+        "throughput_vph": 390.0,
+        "safety_violations": 0,
+        "occupied_steps": 435,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 16,
+        "inserted_vehicles": 38,
+        "in_network_at_end": 22,
+        "not_inserted": 22,
+        "incomplete_trips": 44,
+        "stopped_vehicle_seconds": 997.2999999999981,
+        "stopped_s_per_arrival": 16.621666666666634,
+        "mean_queue": 8.310833333333317,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 544,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.970000000000063,
+          "percent": -19.279643868879273
+        },
+        "mean_queue": {
+          "difference": -1.9850000000000314,
+          "percent": -19.279643868879273
+        },
+        "completed_trips": {
+          "difference": 3,
+          "percent": 23.076923076923077
+        },
+        "throughput_vph": {
+          "difference": 90.0,
+          "percent": 23.076923076923077
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 127,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 41,
+      "schedule_sha256": "4df42115052b2050cce266ee36a36b0cea9353a849c5121789019bf6765a4ee8",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 10,
+        "inserted_vehicles": 29,
+        "in_network_at_end": 19,
+        "not_inserted": 12,
+        "incomplete_trips": 31,
+        "stopped_vehicle_seconds": 1030.9000000000005,
+        "stopped_s_per_arrival": 25.143902439024405,
+        "mean_queue": 8.590833333333338,
+        "throughput_vph": 300.0,
+        "safety_violations": 0,
+        "occupied_steps": 331,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 14,
+        "inserted_vehicles": 36,
+        "in_network_at_end": 22,
+        "not_inserted": 5,
+        "incomplete_trips": 27,
+        "stopped_vehicle_seconds": 737.9999999999962,
+        "stopped_s_per_arrival": 17.999999999999908,
+        "mean_queue": 6.149999999999968,
+        "throughput_vph": 420.0,
+        "safety_violations": 0,
+        "occupied_steps": 509,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -7.143902439024497,
+          "percent": -28.412067125812804
+        },
+        "mean_queue": {
+          "difference": -2.4408333333333694,
+          "percent": -28.412067125812804
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 40.0
+        },
+        "throughput_vph": {
+          "difference": 120.0,
+          "percent": 40.0
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 173,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 43,
+      "schedule_sha256": "bc2fc20bf0836100c027f2b9c7916d51938560c3c24e64a74edaed25b55f5a4b",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 8,
+        "inserted_vehicles": 27,
+        "in_network_at_end": 19,
+        "not_inserted": 16,
+        "incomplete_trips": 35,
+        "stopped_vehicle_seconds": 1071.4999999999945,
+        "stopped_s_per_arrival": 24.918604651162664,
+        "mean_queue": 8.929166666666621,
+        "throughput_vph": 240.0,
+        "safety_violations": 0,
+        "occupied_steps": 287,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 12,
+        "inserted_vehicles": 33,
+        "in_network_at_end": 21,
+        "not_inserted": 10,
+        "incomplete_trips": 31,
+        "stopped_vehicle_seconds": 611.100000000001,
+        "stopped_s_per_arrival": 14.21162790697677,
+        "mean_queue": 5.092500000000009,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 460,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -10.706976744185894,
+          "percent": -42.96780214652318
+        },
+        "mean_queue": {
+          "difference": -3.836666666666612,
+          "percent": -42.96780214652317
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 50.0
+        },
+        "throughput_vph": {
+          "difference": 120.0,
+          "percent": 50.0
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 211,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 36,
+      "schedule_sha256": "e6ef75a87b19c6f19a660c8fc25fc034d5819db16a92df2c01005a66c8bff7a9",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 11,
+        "inserted_vehicles": 32,
+        "in_network_at_end": 21,
+        "not_inserted": 4,
+        "incomplete_trips": 25,
+        "stopped_vehicle_seconds": 944.0000000000044,
+        "stopped_s_per_arrival": 26.222222222222346,
+        "mean_queue": 7.8666666666667036,
+        "throughput_vph": 330.0,
+        "safety_violations": 0,
+        "occupied_steps": 371,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 16,
+        "inserted_vehicles": 36,
+        "in_network_at_end": 20,
+        "not_inserted": 0,
+        "incomplete_trips": 20,
+        "stopped_vehicle_seconds": 508.0999999999996,
+        "stopped_s_per_arrival": 14.113888888888878,
+        "mean_queue": 4.234166666666663,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 545,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -12.108333333333468,
+          "percent": -46.17584745762741
+        },
+        "mean_queue": {
+          "difference": -3.6325000000000403,
+          "percent": -46.17584745762741
+        },
+        "completed_trips": {
+          "difference": 5,
+          "percent": 45.45454545454545
+        },
+        "throughput_vph": {
+          "difference": 150.0,
+          "percent": 45.45454545454545
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 277,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 48,
+      "schedule_sha256": "21d60eb799bb8720a343a24185215ddc04add80653d1de0b21889c9147dd6740",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 12,
+        "inserted_vehicles": 35,
+        "in_network_at_end": 23,
+        "not_inserted": 13,
+        "incomplete_trips": 36,
+        "stopped_vehicle_seconds": 1187.6999999999985,
+        "stopped_s_per_arrival": 24.743749999999967,
+        "mean_queue": 9.897499999999987,
+        "throughput_vph": 360.0,
+        "safety_violations": 0,
+        "occupied_steps": 406,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 16,
+        "inserted_vehicles": 40,
+        "in_network_at_end": 24,
+        "not_inserted": 8,
+        "incomplete_trips": 32,
+        "stopped_vehicle_seconds": 952.0999999999942,
+        "stopped_s_per_arrival": 19.835416666666546,
+        "mean_queue": 7.934166666666618,
+        "throughput_vph": 480.0,
+        "safety_violations": 0,
+        "occupied_steps": 524,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -4.90833333333342,
+          "percent": -19.836659088995916
+        },
+        "mean_queue": {
+          "difference": -1.9633333333333685,
+          "percent": -19.83665908899592
+        },
+        "completed_trips": {
+          "difference": 4,
+          "percent": 33.333333333333336
+        },
+        "throughput_vph": {
+          "difference": 120.0,
+          "percent": 33.333333333333336
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 7,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 110,
+      "schedule_sha256": "63e450b77df249415bde46711951445ab56039334e03d705a6a12665d9b75b20",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 39,
+        "inserted_vehicles": 61,
+        "in_network_at_end": 22,
+        "not_inserted": 49,
+        "incomplete_trips": 71,
+        "stopped_vehicle_seconds": 3074.8999999999783,
+        "stopped_s_per_arrival": 27.953636363636168,
+        "mean_queue": 10.249666666666593,
+        "throughput_vph": 468.0,
+        "safety_violations": 0,
+        "occupied_steps": 1220,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 74,
+        "in_network_at_end": 26,
+        "not_inserted": 36,
+        "incomplete_trips": 62,
+        "stopped_vehicle_seconds": 3004.400000000018,
+        "stopped_s_per_arrival": 27.312727272727436,
+        "mean_queue": 10.014666666666725,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1536,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -0.6409090909087318,
+          "percent": -2.2927574880471235
+        },
+        "mean_queue": {
+          "difference": -0.23499999999986798,
+          "percent": -2.29275748804712
+        },
+        "completed_trips": {
+          "difference": 9,
+          "percent": 23.076923076923077
+        },
+        "throughput_vph": {
+          "difference": 108.0,
+          "percent": 23.076923076923077
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 19,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 114,
+      "schedule_sha256": "3a51f82782be2c1fa00905020ddb2420bf810aaef178ad09f697051beb52d622",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 36,
+        "inserted_vehicles": 58,
+        "in_network_at_end": 22,
+        "not_inserted": 56,
+        "incomplete_trips": 78,
+        "stopped_vehicle_seconds": 3418.5000000000064,
+        "stopped_s_per_arrival": 29.986842105263214,
+        "mean_queue": 11.395000000000021,
+        "throughput_vph": 432.0,
+        "safety_violations": 0,
+        "occupied_steps": 1129,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 74,
+        "in_network_at_end": 26,
+        "not_inserted": 40,
+        "incomplete_trips": 66,
+        "stopped_vehicle_seconds": 3086.2999999999893,
+        "stopped_s_per_arrival": 27.072807017543767,
+        "mean_queue": 10.287666666666631,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1519,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -2.914035087719448,
+          "percent": -9.71771244698015
+        },
+        "mean_queue": {
+          "difference": -1.10733333333339,
+          "percent": -9.717712446980148
+        },
+        "completed_trips": {
+          "difference": 12,
+          "percent": 33.333333333333336
+        },
+        "throughput_vph": {
+          "difference": 144.0,
+          "percent": 33.333333333333336
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 31,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 94,
+      "schedule_sha256": "6780cd6815c4245e67b7b686da7cf17328d3cac93832aa5c9f3f13068d49f1a6",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 29,
+        "inserted_vehicles": 54,
+        "in_network_at_end": 25,
+        "not_inserted": 40,
+        "incomplete_trips": 65,
+        "stopped_vehicle_seconds": 3684.599999999997,
+        "stopped_s_per_arrival": 39.197872340425505,
+        "mean_queue": 12.281999999999991,
+        "throughput_vph": 348.0,
+        "safety_violations": 0,
+        "occupied_steps": 897,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 50,
+        "inserted_vehicles": 69,
+        "in_network_at_end": 19,
+        "not_inserted": 25,
+        "incomplete_trips": 44,
+        "stopped_vehicle_seconds": 2482.700000000008,
+        "stopped_s_per_arrival": 26.41170212765966,
+        "mean_queue": 8.275666666666693,
+        "throughput_vph": 600.0,
+        "safety_violations": 0,
+        "occupied_steps": 1577,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -12.786170212765846,
+          "percent": -32.61955164739702
+        },
+        "mean_queue": {
+          "difference": -4.006333333333298,
+          "percent": -32.61955164739702
+        },
+        "completed_trips": {
+          "difference": 21,
+          "percent": 72.41379310344827
+        },
+        "throughput_vph": {
+          "difference": 252.0,
+          "percent": 72.41379310344827
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 47,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 100,
+      "schedule_sha256": "b0d441c79314f14ff72ad6e6c5c4a1eda8fb35d27ac60e1ee3a55a0947442307",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 39,
+        "inserted_vehicles": 61,
+        "in_network_at_end": 22,
+        "not_inserted": 39,
+        "incomplete_trips": 61,
+        "stopped_vehicle_seconds": 3224.899999999966,
+        "stopped_s_per_arrival": 32.24899999999966,
+        "mean_queue": 10.749666666666553,
+        "throughput_vph": 468.0,
+        "safety_violations": 0,
+        "occupied_steps": 1276,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 72,
+        "in_network_at_end": 24,
+        "not_inserted": 28,
+        "incomplete_trips": 52,
+        "stopped_vehicle_seconds": 3117.1000000000236,
+        "stopped_s_per_arrival": 31.171000000000234,
+        "mean_queue": 10.390333333333412,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1526,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -1.0779999999994274,
+          "percent": -3.342739309744298
+        },
+        "mean_queue": {
+          "difference": -0.3593333333331401,
+          "percent": -3.3427393097442764
+        },
+        "completed_trips": {
+          "difference": 9,
+          "percent": 23.076923076923077
+        },
+        "throughput_vph": {
+          "difference": 108.0,
+          "percent": 23.076923076923077
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 73,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 98,
+      "schedule_sha256": "bab2800825bb1baad369cbbcc4132cdde362599a4c191bf92e752d7643b97f88",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 32,
+        "inserted_vehicles": 54,
+        "in_network_at_end": 22,
+        "not_inserted": 44,
+        "incomplete_trips": 66,
+        "stopped_vehicle_seconds": 3144.4000000000037,
+        "stopped_s_per_arrival": 32.085714285714324,
+        "mean_queue": 10.481333333333346,
+        "throughput_vph": 384.0,
+        "safety_violations": 0,
+        "occupied_steps": 1002,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 47,
+        "inserted_vehicles": 70,
+        "in_network_at_end": 23,
+        "not_inserted": 28,
+        "incomplete_trips": 51,
+        "stopped_vehicle_seconds": 2315.0999999999817,
+        "stopped_s_per_arrival": 23.623469387754916,
+        "mean_queue": 7.716999999999939,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1517,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -8.462244897959408,
+          "percent": -26.373871008778178
+        },
+        "mean_queue": {
+          "difference": -2.764333333333407,
+          "percent": -26.373871008778178
+        },
+        "completed_trips": {
+          "difference": 15,
+          "percent": 46.875
+        },
+        "throughput_vph": {
+          "difference": 180.0,
+          "percent": 46.875
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 101,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 125,
+      "schedule_sha256": "9f1ef401d50a6743f41ebbbfbde2f428d202ef085d1fe08a461b923e6bc456bf",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 38,
+        "inserted_vehicles": 57,
+        "in_network_at_end": 19,
+        "not_inserted": 68,
+        "incomplete_trips": 87,
+        "stopped_vehicle_seconds": 3832.299999999988,
+        "stopped_s_per_arrival": 30.658399999999904,
+        "mean_queue": 12.774333333333294,
+        "throughput_vph": 456.0,
+        "safety_violations": 0,
+        "occupied_steps": 1184,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 70,
+        "in_network_at_end": 22,
+        "not_inserted": 55,
+        "incomplete_trips": 77,
+        "stopped_vehicle_seconds": 3404.099999999995,
+        "stopped_s_per_arrival": 27.23279999999996,
+        "mean_queue": 11.346999999999984,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1506,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.425599999999946,
+          "percent": -11.173446755212133
+        },
+        "mean_queue": {
+          "difference": -1.4273333333333103,
+          "percent": -11.173446755212128
+        },
+        "completed_trips": {
+          "difference": 10,
+          "percent": 26.31578947368421
+        },
+        "throughput_vph": {
+          "difference": 120.0,
+          "percent": 26.31578947368421
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 127,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 102,
+      "schedule_sha256": "dec46bd32166cbbf528dfb0b079239f85a4c46fd61b374a60595ff17926ede7c",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 33,
+        "inserted_vehicles": 57,
+        "in_network_at_end": 24,
+        "not_inserted": 45,
+        "incomplete_trips": 69,
+        "stopped_vehicle_seconds": 3868.40000000002,
+        "stopped_s_per_arrival": 37.92549019607863,
+        "mean_queue": 12.894666666666733,
+        "throughput_vph": 396.0,
+        "safety_violations": 0,
+        "occupied_steps": 1037,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 53,
+        "inserted_vehicles": 74,
+        "in_network_at_end": 21,
+        "not_inserted": 28,
+        "incomplete_trips": 49,
+        "stopped_vehicle_seconds": 2672.900000000011,
+        "stopped_s_per_arrival": 26.204901960784422,
+        "mean_queue": 8.909666666666704,
+        "throughput_vph": 636.0,
+        "safety_violations": 0,
+        "occupied_steps": 1648,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -11.720588235294205,
+          "percent": -30.904249819046708
+        },
+        "mean_queue": {
+          "difference": -3.9850000000000296,
+          "percent": -30.904249819046704
+        },
+        "completed_trips": {
+          "difference": 20,
+          "percent": 60.60606060606061
+        },
+        "throughput_vph": {
+          "difference": 240.0,
+          "percent": 60.60606060606061
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 173,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 100,
+      "schedule_sha256": "6891481dce0e688c61181792f9f28cb1affc949c409e3e8fa31ede8f87b9c88b",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 34,
+        "inserted_vehicles": 56,
+        "in_network_at_end": 22,
+        "not_inserted": 44,
+        "incomplete_trips": 66,
+        "stopped_vehicle_seconds": 3312.099999999973,
+        "stopped_s_per_arrival": 33.12099999999973,
+        "mean_queue": 11.040333333333244,
+        "throughput_vph": 408.0,
+        "safety_violations": 0,
+        "occupied_steps": 1101,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 47,
+        "inserted_vehicles": 71,
+        "in_network_at_end": 24,
+        "not_inserted": 29,
+        "incomplete_trips": 53,
+        "stopped_vehicle_seconds": 2814.400000000011,
+        "stopped_s_per_arrival": 28.14400000000011,
+        "mean_queue": 9.38133333333337,
+        "throughput_vph": 564.0,
+        "safety_violations": 0,
+        "occupied_steps": 1495,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -4.976999999999624,
+          "percent": -15.026720207722182
+        },
+        "mean_queue": {
+          "difference": -1.6589999999998746,
+          "percent": -15.026720207722184
+        },
+        "completed_trips": {
+          "difference": 13,
+          "percent": 38.23529411764706
+        },
+        "throughput_vph": {
+          "difference": 156.0,
+          "percent": 38.23529411764706
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 211,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 107,
+      "schedule_sha256": "d7b585917e634213c8f4fd2e2f4de62aff695423be2ebf65c28388661d29b1dd",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 38,
+        "inserted_vehicles": 58,
+        "in_network_at_end": 20,
+        "not_inserted": 49,
+        "incomplete_trips": 69,
+        "stopped_vehicle_seconds": 3336.1999999999616,
+        "stopped_s_per_arrival": 31.17943925233609,
+        "mean_queue": 11.120666666666539,
+        "throughput_vph": 456.0,
+        "safety_violations": 0,
+        "occupied_steps": 1176,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 48,
+        "inserted_vehicles": 71,
+        "in_network_at_end": 23,
+        "not_inserted": 36,
+        "incomplete_trips": 59,
+        "stopped_vehicle_seconds": 2986.4999999999936,
+        "stopped_s_per_arrival": 27.911214953270967,
+        "mean_queue": 9.954999999999979,
+        "throughput_vph": 576.0,
+        "safety_violations": 0,
+        "occupied_steps": 1508,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -3.268224299065121,
+          "percent": -10.481985492475632
+        },
+        "mean_queue": {
+          "difference": -1.16566666666656,
+          "percent": -10.481985492475632
+        },
+        "completed_trips": {
+          "difference": 10,
+          "percent": 26.31578947368421
+        },
+        "throughput_vph": {
+          "difference": 120.0,
+          "percent": 26.31578947368421
+        }
+      }
+    },
+    {
+      "scenario": "North dominant",
+      "seed": 277,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 900.0,
+        "south": 60.0,
+        "east": 180.0,
+        "west": 120.0
+      },
+      "scheduled_arrivals": 102,
+      "schedule_sha256": "6511a20384fda5c6967bceecc88e3096ae9ece1504edf9951b6611db715f4d3d",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 38,
+        "inserted_vehicles": 64,
+        "in_network_at_end": 26,
+        "not_inserted": 38,
+        "incomplete_trips": 64,
+        "stopped_vehicle_seconds": 3969.7999999999947,
+        "stopped_s_per_arrival": 38.9196078431372,
+        "mean_queue": 13.232666666666649,
+        "throughput_vph": 456.0,
+        "safety_violations": 0,
+        "occupied_steps": 1189,
+        "peak_occupancy": 1
+      },
+      "mamdani": {
+        "completed_trips": 49,
+        "inserted_vehicles": 74,
+        "in_network_at_end": 25,
+        "not_inserted": 28,
+        "incomplete_trips": 53,
+        "stopped_vehicle_seconds": 3355.8999999999946,
+        "stopped_s_per_arrival": 32.90098039215681,
+        "mean_queue": 11.186333333333316,
+        "throughput_vph": 588.0,
+        "safety_violations": 0,
+        "occupied_steps": 1588,
+        "peak_occupancy": 1
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": -6.018627450980389,
+          "percent": -15.464255126202845
+        },
+        "mean_queue": {
+          "difference": -2.046333333333333,
+          "percent": -15.464255126202852
+        },
+        "completed_trips": {
+          "difference": 11,
+          "percent": 28.94736842105263
+        },
+        "throughput_vph": {
+          "difference": 132.0,
+          "percent": 28.94736842105263
+        }
+      }
+    },
+    {
+      "scenario": "Zero",
+      "seed": 7,
+      "duration_s": 120,
+      "demand_vph": {
+        "north": 0.0,
+        "south": 0.0,
+        "east": 0.0,
+        "west": 0.0
+      },
+      "scheduled_arrivals": 0,
+      "schedule_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 0,
+        "inserted_vehicles": 0,
+        "in_network_at_end": 0,
+        "not_inserted": 0,
+        "incomplete_trips": 0,
+        "stopped_vehicle_seconds": 0.0,
+        "stopped_s_per_arrival": null,
+        "mean_queue": 0.0,
+        "throughput_vph": 0.0,
+        "safety_violations": 0,
+        "occupied_steps": 0,
+        "peak_occupancy": 0
+      },
+      "mamdani": {
+        "completed_trips": 0,
+        "inserted_vehicles": 0,
+        "in_network_at_end": 0,
+        "not_inserted": 0,
+        "incomplete_trips": 0,
+        "stopped_vehicle_seconds": 0.0,
+        "stopped_s_per_arrival": null,
+        "mean_queue": 0.0,
+        "throughput_vph": 0.0,
+        "safety_violations": 0,
+        "occupied_steps": 0,
+        "peak_occupancy": 0
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": null,
+          "percent": null
+        },
+        "mean_queue": {
+          "difference": 0.0,
+          "percent": null
+        },
+        "completed_trips": {
+          "difference": 0,
+          "percent": null
+        },
+        "throughput_vph": {
+          "difference": 0.0,
+          "percent": null
+        }
+      }
+    },
+    {
+      "scenario": "Zero",
+      "seed": 7,
+      "duration_s": 300,
+      "demand_vph": {
+        "north": 0.0,
+        "south": 0.0,
+        "east": 0.0,
+        "west": 0.0
+      },
+      "scheduled_arrivals": 0,
+      "schedule_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+      "sumo_version": "SUMO 1.28.0",
+      "fixed": {
+        "completed_trips": 0,
+        "inserted_vehicles": 0,
+        "in_network_at_end": 0,
+        "not_inserted": 0,
+        "incomplete_trips": 0,
+        "stopped_vehicle_seconds": 0.0,
+        "stopped_s_per_arrival": null,
+        "mean_queue": 0.0,
+        "throughput_vph": 0.0,
+        "safety_violations": 0,
+        "occupied_steps": 0,
+        "peak_occupancy": 0
+      },
+      "mamdani": {
+        "completed_trips": 0,
+        "inserted_vehicles": 0,
+        "in_network_at_end": 0,
+        "not_inserted": 0,
+        "incomplete_trips": 0,
+        "stopped_vehicle_seconds": 0.0,
+        "stopped_s_per_arrival": null,
+        "mean_queue": 0.0,
+        "throughput_vph": 0.0,
+        "safety_violations": 0,
+        "occupied_steps": 0,
+        "peak_occupancy": 0
+      },
+      "paired": {
+        "stopped_s_per_arrival": {
+          "difference": null,
+          "percent": null
+        },
+        "mean_queue": {
+          "difference": 0.0,
+          "percent": null
+        },
+        "completed_trips": {
+          "difference": 0,
+          "percent": null
+        },
+        "throughput_vph": {
+          "difference": 0.0,
+          "percent": null
+        }
+      }
+    }
+  ],
+  "summary": {
+    "groups": [
+      {
+        "scenario": "Balanced",
+        "duration_s": 120,
+        "pairs": 10,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 10,
+              "mean": 26.506972614989202,
+              "sample_sd": 3.6201168742209813
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 23.03970095667431,
+              "sample_sd": 3.2735150545960727
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -3.4672716583148917,
+              "sample_sd": 3.0304552783233087
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -12.462024797346107,
+              "sample_sd": 10.368982666994272
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 10,
+              "mean": 8.96525000000001,
+              "sample_sd": 1.8061869003032778
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 7.834666666666667,
+              "sample_sd": 1.8078084320968553
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -1.1305833333333428,
+              "sample_sd": 0.9205652827555609
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -12.462024797346105,
+              "sample_sd": 10.368982666994272
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 10,
+              "mean": 13.8,
+              "sample_sd": 2.3475755815545347
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 15.8,
+              "sample_sd": 2.043961295567452
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 2,
+              "sample_sd": 1.563471919941143
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 15.709239290121642,
+              "sample_sd": 13.274284629091902
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 10,
+              "mean": 414.0,
+              "sample_sd": 70.42726744663604
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 474.0,
+              "sample_sd": 61.318838867023565
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 60.0,
+              "sample_sd": 46.9041575982343
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 15.709239290121642,
+              "sample_sd": 13.274284629091902
+            }
+          }
+        }
+      },
+      {
+        "scenario": "Balanced",
+        "duration_s": 300,
+        "pairs": 10,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 10,
+              "mean": 56.97202912738496,
+              "sample_sd": 4.16470625238229
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 51.62044594894858,
+              "sample_sd": 5.494028861919571
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -5.35158317843638,
+              "sample_sd": 3.2806349290702594
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -9.469170089970767,
+              "sample_sd": 5.904029639578836
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 10,
+              "mean": 19.181699999999992,
+              "sample_sd": 2.524365630860851
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 17.459500000000002,
+              "sample_sd": 3.1590669948226435
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -1.7221999999999915,
+              "sample_sd": 0.9829649680406295
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -9.469170089970765,
+              "sample_sd": 5.9040296395788365
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 10,
+              "mean": 45.6,
+              "sample_sd": 2.4585451886114367
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 50.2,
+              "sample_sd": 2.6583202716502514
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 4.6,
+              "sample_sd": 1.776388345929897
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 10.155956611424202,
+              "sample_sd": 4.135880291438561
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 10,
+              "mean": 547.2,
+              "sample_sd": 29.50254226333724
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 602.4,
+              "sample_sd": 31.899843259803017
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 55.2,
+              "sample_sd": 21.316660151158764
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 10.155956611424202,
+              "sample_sd": 4.135880291438561
+            }
+          }
+        }
+      },
+      {
+        "scenario": "NS-heavy",
+        "duration_s": 120,
+        "pairs": 10,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 10,
+              "mean": 26.53942373604407,
+              "sample_sd": 2.945985212278329
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 21.562358493401046,
+              "sample_sd": 3.468642552809233
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -4.977065242643026,
+              "sample_sd": 2.0010099107444757
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -18.868739217553088,
+              "sample_sd": 7.3398728485551255
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 10,
+              "mean": 10.962583333333326,
+              "sample_sd": 1.9654756849703978
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 8.876499999999998,
+              "sample_sd": 1.7012976075286623
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -2.0860833333333284,
+              "sample_sd": 1.031719995779538
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -18.868739217553088,
+              "sample_sd": 7.339872848555128
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 10,
+              "mean": 14,
+              "sample_sd": 1.7638342073763937
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 17,
+              "sample_sd": 2.494438257849294
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 3,
+              "sample_sd": 2.0548046676563256
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 21.899913811678516,
+              "sample_sd": 15.686009785988729
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 10,
+              "mean": 420.0,
+              "sample_sd": 52.91502622129181
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 510.0,
+              "sample_sd": 74.83314773547883
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 90.0,
+              "sample_sd": 61.644140029689765
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 21.899913811678516,
+              "sample_sd": 15.686009785988729
+            }
+          }
+        }
+      },
+      {
+        "scenario": "NS-heavy",
+        "duration_s": 300,
+        "pairs": 10,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 10,
+              "mean": 45.86497442391189,
+              "sample_sd": 4.783972411216173
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 45.33866162153625,
+              "sample_sd": 3.694837287785056
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -0.5263128023756416,
+              "sample_sd": 1.8843247613176692
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -0.8621523380953087,
+              "sample_sd": 4.346754710017995
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 10,
+              "mean": 19.09010000000003,
+              "sample_sd": 1.6664722779231353
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 18.924833333333346,
+              "sample_sd": 1.8245778422608208
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -0.16526666666668408,
+              "sample_sd": 0.8396823297026326
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -0.8621523380953108,
+              "sample_sd": 4.346754710017993
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 10,
+              "mean": 45,
+              "sample_sd": 2.3570226039551585
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 49.5,
+              "sample_sd": 2.3687784005919825
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 4.5,
+              "sample_sd": 1.9578900207451218
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 10.099999817675412,
+              "sample_sd": 4.473599568398898
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 10,
+              "mean": 540.0,
+              "sample_sd": 28.284271247461902
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 594.0,
+              "sample_sd": 28.42534080710379
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 54.0,
+              "sample_sd": 23.49468024894146
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 10.099999817675412,
+              "sample_sd": 4.473599568398898
+            }
+          }
+        }
+      },
+      {
+        "scenario": "EW-heavy",
+        "duration_s": 120,
+        "pairs": 10,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 10,
+              "mean": 27.96431760911505,
+              "sample_sd": 2.346048956344347
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 23.494012375268394,
+              "sample_sd": 3.8371596453918695
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -4.470305233846655,
+              "sample_sd": 2.2667720358127093
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -16.280751119016934,
+              "sample_sd": 8.218931193198209
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 10,
+              "mean": 11.841166666666677,
+              "sample_sd": 1.8009322517264859
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 10.02616666666666,
+              "sample_sd": 2.464205015420738
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -1.8150000000000173,
+              "sample_sd": 0.7916687134476508
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -16.280751119016937,
+              "sample_sd": 8.218931193198209
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 10,
+              "mean": 13.6,
+              "sample_sd": 2.0110804171997807
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 16,
+              "sample_sd": 1.247219128924647
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 2.4,
+              "sample_sd": 1.3498971154211057
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 19.28929403929404,
+              "sample_sd": 14.163852766444778
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 10,
+              "mean": 408.0,
+              "sample_sd": 60.332412515993425
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 480.0,
+              "sample_sd": 37.416573867739416
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 72.0,
+              "sample_sd": 40.496913462633174
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 19.28929403929404,
+              "sample_sd": 14.163852766444778
+            }
+          }
+        }
+      },
+      {
+        "scenario": "EW-heavy",
+        "duration_s": 300,
+        "pairs": 10,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 10,
+              "mean": 48.030657632059835,
+              "sample_sd": 4.676412303306315
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 46.471507204234875,
+              "sample_sd": 4.926752450428415
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -1.559150427824963,
+              "sample_sd": 1.8806260564737507
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -3.253977098829218,
+              "sample_sd": 3.8101435333493114
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 10,
+              "mean": 19.718100000000064,
+              "sample_sd": 2.0392096692857318
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 19.11409999999999,
+              "sample_sd": 2.4513380677136216
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -0.6040000000000745,
+              "sample_sd": 0.7207494898787304
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -3.2539770988292216,
+              "sample_sd": 3.8101435333493114
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 10,
+              "mean": 44.7,
+              "sample_sd": 2.7100635498903793
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 48.8,
+              "sample_sd": 1.3165611772087666
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 4.1,
+              "sample_sd": 2.4244128727957577
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 9.47064056039328,
+              "sample_sd": 6.075418384897678
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 10,
+              "mean": 536.4,
+              "sample_sd": 32.52076259868455
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 585.6,
+              "sample_sd": 15.798734126505199
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 49.2,
+              "sample_sd": 29.09295447354909
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 9.47064056039328,
+              "sample_sd": 6.075418384897678
+            }
+          }
+        }
+      },
+      {
+        "scenario": "North dominant",
+        "duration_s": 120,
+        "pairs": 10,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 10,
+              "mean": 24.116645119020696,
+              "sample_sd": 2.9645442200005174
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 16.848870054250845,
+              "sample_sd": 2.4164287111593876
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -7.267775064769849,
+              "sample_sd": 3.4824032251545445
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -29.34320702105611,
+              "sample_sd": 12.542815980537865
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 10,
+              "mean": 8.411333333333335,
+              "sample_sd": 1.0315148425351737
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 5.958083333333324,
+              "sample_sd": 1.374162037029229
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -2.4532500000000113,
+              "sample_sd": 1.003907600668009
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -29.34320702105611,
+              "sample_sd": 12.542815980537865
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 10,
+              "mean": 10.3,
+              "sample_sd": 1.946506842754191
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 14.3,
+              "sample_sd": 1.4181364924121764
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 4,
+              "sample_sd": 1.4142135623730951
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 41.825369075369075,
+              "sample_sd": 20.07837534073562
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 10,
+              "mean": 309.0,
+              "sample_sd": 58.39520528262573
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 429.0,
+              "sample_sd": 42.5440947723653
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 120.0,
+              "sample_sd": 42.42640687119285
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 41.825369075369075,
+              "sample_sd": 20.07837534073562
+            }
+          }
+        }
+      },
+      {
+        "scenario": "North dominant",
+        "duration_s": 300,
+        "pairs": 10,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 10,
+              "mean": 33.32770023865904,
+              "sample_sd": 3.9637097744488177
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 27.798560311189828,
+              "sample_sd": 2.5930977372957265
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -5.529139927469215,
+              "sample_sd": 4.219385452972367
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -15.739728930160627,
+              "sample_sd": 10.790048027146499
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 10,
+              "mean": 11.622033333333297,
+              "sample_sd": 1.0834094611428748
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 9.746466666666675,
+              "sample_sd": 1.1819638209666492
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": -1.875566666666621,
+              "sample_sd": 1.339208731276072
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": -15.739728930160624,
+              "sample_sd": 10.7900480271465
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 10,
+              "mean": 35.6,
+              "sample_sd": 3.438345855527367
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 48.6,
+              "sample_sd": 1.776388345929897
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 13,
+              "sample_sd": 4.371625682868
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 37.91962746827565,
+              "sample_sd": 16.984520534257992
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 10,
+              "mean": 427.2,
+              "sample_sd": 41.2601502663284
+            },
+            "mamdani": {
+              "n": 10,
+              "mean": 583.2,
+              "sample_sd": 21.316660151158764
+            },
+            "paired_difference": {
+              "n": 10,
+              "mean": 156.0,
+              "sample_sd": 52.459508194416
+            },
+            "paired_percent": {
+              "n": 10,
+              "mean": 37.91962746827565,
+              "sample_sd": 16.984520534257992
+            }
+          }
+        }
+      },
+      {
+        "scenario": "Zero",
+        "duration_s": 120,
+        "pairs": 1,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mamdani": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "paired_difference": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "paired_percent": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "mamdani": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "paired_difference": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "paired_percent": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 1,
+              "mean": 0,
+              "sample_sd": null
+            },
+            "mamdani": {
+              "n": 1,
+              "mean": 0,
+              "sample_sd": null
+            },
+            "paired_difference": {
+              "n": 1,
+              "mean": 0,
+              "sample_sd": null
+            },
+            "paired_percent": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "mamdani": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "paired_difference": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "paired_percent": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        }
+      },
+      {
+        "scenario": "Zero",
+        "duration_s": 300,
+        "pairs": 1,
+        "metrics": {
+          "stopped_s_per_arrival": {
+            "fixed": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mamdani": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "paired_difference": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "paired_percent": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          },
+          "mean_queue": {
+            "fixed": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "mamdani": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "paired_difference": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "paired_percent": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          },
+          "completed_trips": {
+            "fixed": {
+              "n": 1,
+              "mean": 0,
+              "sample_sd": null
+            },
+            "mamdani": {
+              "n": 1,
+              "mean": 0,
+              "sample_sd": null
+            },
+            "paired_difference": {
+              "n": 1,
+              "mean": 0,
+              "sample_sd": null
+            },
+            "paired_percent": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          },
+          "throughput_vph": {
+            "fixed": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "mamdani": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "paired_difference": {
+              "n": 1,
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "paired_percent": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        }
+      }
+    ],
+    "overall_nonzero": {
+      "pairs": 80,
+      "exposure_s": 16800,
+      "scheduled_arrivals": 6387,
+      "fixed": {
+        "stopped_s_per_arrival": 40.246156254892774,
+        "mean_queue": 15.3007261904762,
+        "throughput_vph": 477.0,
+        "completed_trips": 2226,
+        "incomplete_trips": 4161
+      },
+      "mamdani": {
+        "stopped_s_per_arrival": 36.78866447471427,
+        "mean_queue": 13.986261904761905,
+        "throughput_vph": 557.5714285714286,
+        "completed_trips": 2602,
+        "incomplete_trips": 3785
+      },
+      "change_pct": {
+        "stopped_s_per_arrival": -8.59086208949004,
+        "mean_queue": -8.590862089490045,
+        "completed_trips": 16.89128481581312,
+        "throughput_vph": 16.891284815813112
+      },
+      "mamdani_regressions": {
+        "stopped_s_per_arrival": 6,
+        "mean_queue": 6,
+        "completed_trips": 0,
+        "throughput_vph": 0
+      }
+    },
+    "safety_violations": 0
+  }
+}

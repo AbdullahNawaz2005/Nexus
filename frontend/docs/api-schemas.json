@@ -1,0 +1,1064 @@
+{
+  "apiError": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "error": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "code",
+          "message"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "error"
+    ],
+    "additionalProperties": false
+  },
+  "comparisonRequest": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "fixed_run_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "adaptive_run_id": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "fixed_run_id",
+      "adaptive_run_id"
+    ],
+    "additionalProperties": false
+  },
+  "comparisonResult": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "source": {
+        "type": "string",
+        "const": "backend"
+      },
+      "runs": {
+        "type": "object",
+        "properties": {
+          "fixed_run_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "adaptive_run_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "fixed_run_id",
+          "adaptive_run_id"
+        ],
+        "additionalProperties": false
+      },
+      "network_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "demand": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string",
+          "enum": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        "additionalProperties": {
+          "type": "number",
+          "minimum": 0
+        },
+        "required": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
+      },
+      "duration_s": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "seed": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      },
+      "fixed": {
+        "type": "object",
+        "properties": {
+          "mean_stopped_s": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "mean_queue_vehicles": {
+            "type": "number",
+            "minimum": 0
+          },
+          "exited_vehicles": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": [
+          "mean_stopped_s",
+          "mean_queue_vehicles",
+          "exited_vehicles"
+        ],
+        "additionalProperties": false
+      },
+      "adaptive": {
+        "type": "object",
+        "properties": {
+          "mean_stopped_s": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "mean_queue_vehicles": {
+            "type": "number",
+            "minimum": 0
+          },
+          "exited_vehicles": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": [
+          "mean_stopped_s",
+          "mean_queue_vehicles",
+          "exited_vehicles"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "source",
+      "runs",
+      "network_id",
+      "demand",
+      "duration_s",
+      "seed",
+      "fixed",
+      "adaptive"
+    ],
+    "additionalProperties": false
+  },
+  "controllerConfig": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "const": "fixed_time"
+          },
+          "plan_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "kind",
+          "plan_id"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "const": "mamdani"
+          },
+          "rule_set_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "kind",
+          "rule_set_id"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  "metrics": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "mean_stopped_s": {
+        "anyOf": [
+          {
+            "type": "number",
+            "minimum": 0
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "mean_queue_vehicles": {
+        "type": "number",
+        "minimum": 0
+      },
+      "exited_vehicles": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      }
+    },
+    "required": [
+      "mean_stopped_s",
+      "mean_queue_vehicles",
+      "exited_vehicles"
+    ],
+    "additionalProperties": false
+  },
+  "replayPage": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "source": {
+        "type": "string",
+        "const": "backend"
+      },
+      "run_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "next_cursor": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "frames": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "time_s": {
+              "type": "number",
+              "minimum": 0
+            },
+            "signals": {
+              "type": "object",
+              "propertyNames": {
+                "type": "string",
+                "enum": [
+                  "north",
+                  "south",
+                  "east",
+                  "west"
+                ]
+              },
+              "additionalProperties": {
+                "type": "string",
+                "enum": [
+                  "red",
+                  "amber",
+                  "green"
+                ]
+              },
+              "required": [
+                "north",
+                "south",
+                "east",
+                "west"
+              ]
+            },
+            "vehicles": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "vehicle_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "approach": {
+                    "type": "string",
+                    "enum": [
+                      "north",
+                      "south",
+                      "east",
+                      "west"
+                    ]
+                  },
+                  "turn": {
+                    "type": "string",
+                    "enum": [
+                      "left",
+                      "straight",
+                      "right"
+                    ]
+                  },
+                  "x_m": {
+                    "type": "number"
+                  },
+                  "y_m": {
+                    "type": "number"
+                  },
+                  "heading_deg": {
+                    "type": "number",
+                    "minimum": 0,
+                    "exclusiveMaximum": 360
+                  }
+                },
+                "required": [
+                  "vehicle_id",
+                  "approach",
+                  "turn",
+                  "x_m",
+                  "y_m",
+                  "heading_deg"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "time_s",
+            "signals",
+            "vehicles"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "source",
+      "run_id",
+      "next_cursor",
+      "frames"
+    ],
+    "additionalProperties": false
+  },
+  "signalState": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "propertyNames": {
+      "type": "string",
+      "enum": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ]
+    },
+    "additionalProperties": {
+      "type": "string",
+      "enum": [
+        "red",
+        "amber",
+        "green"
+      ]
+    },
+    "required": [
+      "north",
+      "south",
+      "east",
+      "west"
+    ]
+  },
+  "simulationRequest": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "network_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "demand": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string",
+          "enum": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        "additionalProperties": {
+          "type": "number",
+          "minimum": 0
+        },
+        "required": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
+      },
+      "seed": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      },
+      "duration_s": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "controller": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "const": "fixed_time"
+              },
+              "plan_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "kind",
+              "plan_id"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "const": "mamdani"
+              },
+              "rule_set_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "kind",
+              "rule_set_id"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "analysis_job_id": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "network_id",
+      "demand",
+      "seed",
+      "duration_s",
+      "controller",
+      "analysis_job_id"
+    ],
+    "additionalProperties": false
+  },
+  "simulationStatus": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "queued"
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "running"
+          },
+          "progress": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status",
+          "progress"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "succeeded"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "request": {
+                "type": "object",
+                "properties": {
+                  "network_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "demand": {
+                    "type": "object",
+                    "propertyNames": {
+                      "type": "string",
+                      "enum": [
+                        "north",
+                        "south",
+                        "east",
+                        "west"
+                      ]
+                    },
+                    "additionalProperties": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "required": [
+                      "north",
+                      "south",
+                      "east",
+                      "west"
+                    ]
+                  },
+                  "seed": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "duration_s": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "controller": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "type": "string",
+                            "const": "fixed_time"
+                          },
+                          "plan_id": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "plan_id"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "type": "string",
+                            "const": "mamdani"
+                          },
+                          "rule_set_id": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "rule_set_id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "analysis_job_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "network_id",
+                  "demand",
+                  "seed",
+                  "duration_s",
+                  "controller",
+                  "analysis_job_id"
+                ],
+                "additionalProperties": false
+              },
+              "metrics": {
+                "type": "object",
+                "properties": {
+                  "mean_stopped_s": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "mean_queue_vehicles": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "exited_vehicles": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "mean_stopped_s",
+                  "mean_queue_vehicles",
+                  "exited_vehicles"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "request",
+              "metrics"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "cancelled"
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "failed"
+          },
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status",
+          "error"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  "trafficDemand": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "propertyNames": {
+      "type": "string",
+      "enum": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ]
+    },
+    "additionalProperties": {
+      "type": "number",
+      "minimum": 0
+    },
+    "required": [
+      "north",
+      "south",
+      "east",
+      "west"
+    ]
+  },
+  "vehicleTrajectory": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "vehicle_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "approach": {
+        "type": "string",
+        "enum": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
+      },
+      "turn": {
+        "type": "string",
+        "enum": [
+          "left",
+          "straight",
+          "right"
+        ]
+      },
+      "x_m": {
+        "type": "number"
+      },
+      "y_m": {
+        "type": "number"
+      },
+      "heading_deg": {
+        "type": "number",
+        "minimum": 0,
+        "exclusiveMaximum": 360
+      }
+    },
+    "required": [
+      "vehicle_id",
+      "approach",
+      "turn",
+      "x_m",
+      "y_m",
+      "heading_deg"
+    ],
+    "additionalProperties": false
+  },
+  "videoAnalysisJob": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "queued"
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "running"
+          },
+          "progress": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status",
+          "progress"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "succeeded"
+          },
+          "result": {
+            "type": "object",
+            "properties": {
+              "duration_s": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "unique_vehicles": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "observed_demand": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string",
+                  "enum": [
+                    "north",
+                    "south",
+                    "east",
+                    "west"
+                  ]
+                },
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              }
+            },
+            "required": [
+              "duration_s",
+              "unique_vehicles",
+              "observed_demand"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "cancelled"
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "const": "backend"
+          },
+          "status": {
+            "type": "string",
+            "const": "failed"
+          },
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "code",
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "status",
+          "error"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  }
+}

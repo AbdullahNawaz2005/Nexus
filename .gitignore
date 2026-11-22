@@ -1,0 +1,43 @@
+﻿**/.git/
+**/.venv/
+**/venv/
+**/node_modules/
+**/dist/
+**/build/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.vite/
+**/.next/
+**/.playwright-mcp/
+**/coverage/
+**/htmlcov/
+**/.cache/
+**/.tox/
+**/.coverage
+**/*.pyc
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.log
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/id_rsa
+**/id_ed25519
+
+# Local design research and agent tooling
+frontend/Front end creative research/
+frontend/.agents/
+frontend/.codex/
+frontend/.impeccable/
+
+# Generated QA artifacts
+frontend/qa/
+
+git-add-output.txt
