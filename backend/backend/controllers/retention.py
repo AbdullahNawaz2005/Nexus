@@ -1,7 +1,8 @@
 """Experimental renewal policy, called only at reservation-safe green expiry."""
 BASELINE = "ruleset-v1"
 RETENTION = "ruleset-v2-retention"
-RULE_SETS = (BASELINE, RETENTION)
+FAIR = "ruleset-v3-fair-selection"
+RULE_SETS = (BASELINE, RETENTION, FAIR)
 MAX_CONTINUOUS_S = 24.0
 RENEWAL_S = 2.0
 

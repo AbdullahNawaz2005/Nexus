@@ -4,7 +4,7 @@ from threading import Event
 
 import pytest
 
-from backend.controllers.retention import RETENTION, renewal
+from backend.controllers.retention import FAIR, RETENTION, renewal
 from backend.core.exceptions import ValidationError
 from backend.evaluate_retention import inputs
 from backend.schemas.models import Direction as D
@@ -76,16 +76,18 @@ def test_archived_outcomes(adaptive):
         assert run.metrics.exited_vehicles == expected["completed_trips"]
 
 
-def test_cancel_retention_run():
+@pytest.mark.parametrize("policy", [RETENTION, FAIR])
+def test_cancel_retention_run(policy):
     request = make_request(adaptive=True)
-    request.controller.rule_set_id = RETENTION
+    request.controller.rule_set_id = policy
     cancel = Event()
     with pytest.raises(RunCancelled):
         run_simulation(request, [], cancel, progress=lambda _: cancel.set())
 
-def test_arrival_during_renewal():
+@pytest.mark.parametrize("policy", [RETENTION, FAIR])
+def test_arrival_during_renewal(policy):
     request = make_request((1500,0,0,0), adaptive=True, seed=7)
-    request.controller.rule_set_id = RETENTION
+    request.controller.rule_set_id = policy
     _, schedule = inputs("Late competitor", (1500,0,0,0), 7, 120)
     trace = DecisionTrace()
     result = run_simulation(request, schedule, Event(), trace=trace)
@@ -100,7 +102,8 @@ def test_arrival_during_renewal():
     assert any(e["kind"] == "request" and e["time_s"] == decision["time_s"] for e in trace.events)
 
 
-def test_protected_upstream_vehicle_defers_expiry(monkeypatch):
+@pytest.mark.parametrize("policy", [RETENTION, FAIR])
+def test_protected_upstream_vehicle_defers_expiry(monkeypatch, policy):
     from traci._vehicle import VehicleDomain
     resume = VehicleDomain.resume
 
@@ -110,7 +113,7 @@ def test_protected_upstream_vehicle_defers_expiry(monkeypatch):
 
     monkeypatch.setattr(VehicleDomain, "resume", stall_after_release)
     request = make_request((1500,0,0,0), adaptive=True, seed=7)
-    request.controller.rule_set_id = RETENTION
+    request.controller.rule_set_id = policy
     _, schedule = inputs("", (1500,0,0,0), 7, 120)
     trace = DecisionTrace()
     result = run_simulation(request, schedule, Event(), trace=trace)

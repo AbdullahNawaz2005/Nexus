@@ -19,7 +19,8 @@ import traci.constants as tc
 from sumolib.miscutils import getFreeSocketPort
 from traci.exceptions import FatalTraCIError
 
-from backend.controllers.retention import RETENTION, RULE_SETS, MAX_CONTINUOUS_S, renewal
+from backend.controllers.fair_selection import FairSelection
+from backend.controllers.retention import FAIR, RETENTION, RULE_SETS, MAX_CONTINUOUS_S, renewal
 from backend.controllers.fixed_time import FixedTimeController
 from backend.controllers.fuzzy import MamdaniFuzzyController
 from backend.controllers.safety_supervisor import Phase, SafetySupervisor
@@ -239,6 +240,7 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
     policy = request.controller.rule_set_id if request.controller.kind == "mamdani" else None
     if policy is not None and policy not in RULE_SETS:
         raise ValueError(f"Unknown rule_set_id: {policy}")
+    fair = FairSelection.configured() if policy == FAIR else None
     green_start = 0.0
     supervisor = SafetySupervisor()
     metric = MetricsCollector(request.duration_s, len(schedule))
@@ -247,6 +249,8 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
     green_until = controller.get_green_duration(supervisor.authorized_approach, {}, {})
     junction.signal(supervisor)
     if trace is not None:
+        if fair is not None:
+            trace.metadata.update(policy=policy, threshold_s=fair.threshold)
         trace.start(junction.network_hash, sumo_version, STEP_S, supervisor, green_until, controller)
     frames = []
     if capture_replay:
@@ -302,6 +306,8 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
 
         if trace is not None:
             trace.observe(now, supervisor, queues, leaders)
+        if fair is not None:
+            fair.observe(now, leaders)
         previous_phase = supervisor.phase
         supervisor.update(STEP_S, occupants)
         approach = supervisor.authorized_approach
@@ -316,7 +322,7 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
             # A released car still upstream must have time to reach its signal.
             if reserved_car is None or reserved_car.lane not in junction.inbound:
                 extension = 0.0
-                if policy == RETENTION:
+                if policy in (RETENTION, FAIR):
                     extension, reason = renewal(now, green_start, approach, queues, leaders)
                     if trace is not None:
                         trace.event(now, "retention_granted" if extension else "retention_denied",
@@ -326,9 +332,15 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
                 if extension:
                     green_until = now + extension
                 else:
-                    target = controller.get_next_approach(queues, max_wait, approach)
-                    if trace is not None:
-                        trace.selection(now, supervisor, queues, max_wait, target, controller)
+                    if fair is None:
+                        target = controller.get_next_approach(queues, max_wait, approach)
+                        if trace is not None:
+                            trace.selection(now, supervisor, queues, max_wait, target, controller)
+                    else:
+                        target, decision = fair.choose(now, approach, queues, max_wait, explain=trace is not None)
+                        if trace is not None:
+                            trace.event(now, "request", supervisor, queues, max_wait,
+                                        policy=policy, target=target, **decision)
                     supervisor.request_phase_change(target)
                     if trace is not None and supervisor.phase != Phase.GREEN:
                         trace.event(now, "transition", supervisor, queues, max_wait, previous=Phase.GREEN)
@@ -339,6 +351,8 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
             if (leader is not None and vehicles[leader].stopped
                     and supervisor.try_grant_admission(leader, approach)):
                 connection.vehicle.resume(leader)
+                if fair is not None:
+                    fair.admitted(now, approach)
                 if trace is not None:
                     trace.event(now, 'admission', supervisor, queues, max_wait, vehicle=leader)
         junction.signal(supervisor)
