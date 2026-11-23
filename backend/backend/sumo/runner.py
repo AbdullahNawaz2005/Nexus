@@ -217,6 +217,7 @@ def run_simulation(
     progress: Callable[[float], None] = lambda _: None,
     *,
     capture_replay: bool = True,
+    trace=None,
 ) -> RunOutput:
     _check_cancel(cancel)
     with TemporaryDirectory(prefix="traffic-ai-") as directory:
@@ -226,10 +227,10 @@ def run_simulation(
         routes = generator.write_routes_file(list(schedule))
         _check_cancel(cancel)
         with sumo_connection(net, routes, request.seed, cancel) as connection:
-            return _step(request, tuple(schedule), cancel, progress, Junction(net, connection), capture_replay)
+            return _step(request, tuple(schedule), cancel, progress, Junction(net, connection), capture_replay, trace)
 
 
-def _step(request, schedule, cancel, progress, junction: Junction, capture_replay: bool) -> RunOutput:
+def _step(request, schedule, cancel, progress, junction: Junction, capture_replay: bool, trace=None) -> RunOutput:
     connection = junction.connection
     _, sumo_version = connection.getVersion()
     controller = (FixedTimeController() if request.controller.kind == "fixed_time"
@@ -240,6 +241,8 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
     waits: dict[str, int] = {}
     green_until = controller.get_green_duration(supervisor.authorized_approach, {}, {})
     junction.signal(supervisor)
+    if trace is not None:
+        trace.start(junction.network_hash, sumo_version, STEP_S, supervisor, green_until, controller)
     frames = []
     if capture_replay:
         frames.append(ReplayFrame(time_s=0, signals=supervisor.get_signal_states(), vehicles=[]))
@@ -292,20 +295,35 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
         queued_count = sum(queues.values())
         metric.record_step(queued_count, len(simulation[tc.VAR_ARRIVED_VEHICLES_IDS]), STEP_S)
 
+        if trace is not None:
+            trace.observe(now, supervisor, queues, leaders)
         previous_phase = supervisor.phase
         supervisor.update(STEP_S, occupants)
         approach = supervisor.authorized_approach
         if previous_phase != Phase.GREEN and supervisor.phase == Phase.GREEN:
             green_until = now + controller.get_green_duration(approach, queues, max_wait)
+            if trace is not None:
+                trace.green(now, supervisor, queues, max_wait, green_until - now, controller)
+        if trace is not None and previous_phase != supervisor.phase:
+            trace.event(now, "transition", supervisor, queues, max_wait, previous=previous_phase)
         if supervisor.phase == Phase.GREEN and now >= green_until - 1e-9:
             # A released car still upstream must have time to reach its signal.
             if reserved_car is None or reserved_car.lane not in junction.inbound:
-                supervisor.request_phase_change(controller.get_next_approach(queues, max_wait, approach))
+                target = controller.get_next_approach(queues, max_wait, approach)
+                if trace is not None:
+                    trace.selection(now, supervisor, queues, max_wait, target, controller)
+                supervisor.request_phase_change(target)
+                if trace is not None and supervisor.phase != Phase.GREEN:
+                    trace.event(now, "transition", supervisor, queues, max_wait, previous=Phase.GREEN)
+            elif trace is not None:
+                trace.event(now, "expiry_deferred", supervisor, queues, max_wait)
         if now + 1.0 <= green_until + 1e-9:
             leader = leaders.get(approach)
             if (leader is not None and vehicles[leader].stopped
                     and supervisor.try_grant_admission(leader, approach)):
                 connection.vehicle.resume(leader)
+                if trace is not None:
+                    trace.event(now, 'admission', supervisor, queues, max_wait, vehicle=leader)
         junction.signal(supervisor)
         if capture_replay:
             frames.append(ReplayFrame(

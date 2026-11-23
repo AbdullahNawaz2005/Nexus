@@ -135,7 +135,7 @@ class _FuzzyInferenceSystem:
 
     # -- inference -----------------------------------------------------------
 
-    def evaluate(self, q_active: float, q_competing: float, w_max: float) -> float:
+    def evaluate(self, q_active: float, q_competing: float, w_max: float, activations=None) -> float:
         """Run the full Mamdani FIS and return a crisp green-extension value."""
         # 1. Fuzzify inputs
         qa_grades = self._fuzzify_queue(q_active)
@@ -143,15 +143,17 @@ class _FuzzyInferenceSystem:
         wm_grades = self._fuzzify_wait(w_max)
 
         return _infer(self._out_universe, self._out_mf, self._rules,
-                      (qa_grades, qc_grades, wm_grades))
+                      (qa_grades, qc_grades, wm_grades), activations)
 
 
-def _infer(universe, output_sets, rules, inputs) -> float:
+def _infer(universe, output_sets, rules, inputs, activations=None) -> float:
     """Mamdani min conjunction, min implication, max aggregation and centroid."""
     aggregated = np.zeros_like(universe)
     for *antecedents, output in rules:
         strength = min(grades[label] for grades, label in zip(inputs, antecedents))
         if strength:
+            if activations is not None:
+                activations.append(dict(inputs=antecedents, output=output, strength=strength))
             np.maximum(aggregated, np.minimum(output_sets[output], strength), out=aggregated)
     area = np.trapezoid(aggregated, universe)
     return float(np.trapezoid(universe * aggregated, universe) / area) if area else 0.0
