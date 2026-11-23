@@ -1,6 +1,7 @@
 """Four-policy matched experiment. Writes only to a newly created directory."""
 
 import argparse
+from collections import defaultdict
 import csv
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict
@@ -82,9 +83,10 @@ def schedule_for(name, rates, seed, duration):
 
 def age_metrics(trace):
     # Reconstruct pre-admission ages from right-end samples for every policy.
-    admissions = {
-        e["time_s"]: e["current"] for e in trace.events if e["kind"] == "admission"
-    }
+    admissions = defaultdict(list)
+    for event in trace.events:
+        if event["kind"] == "admission":
+            admissions[event["time_s"]].append(event["current"])
     tracker = FairSelection(None)
     peak = dict.fromkeys(Direction, 0.0)
     presence = dict.fromkeys(Direction, 0)
@@ -96,8 +98,8 @@ def age_metrics(trace):
             for d in row["state"]["inbound"]:
                 peak[d] = max(peak[d], tracker.episodes[d].ages(now)[0])
                 presence[d] += 1
-            if now in admissions:
-                tracker.admitted(now, admissions[now])
+            for direction in admissions.get(now, ()):
+                tracker.admitted(now, direction)
     return peak, {d: round(n * step, 9) for d, n in presence.items()}
 
 

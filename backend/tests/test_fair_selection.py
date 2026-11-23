@@ -4,7 +4,7 @@ import pytest
 
 from backend.controllers.fair_selection import FairSelection
 from backend.controllers.retention import FAIR
-from backend.evaluate_fair import schedule_for
+from backend.evaluate_fair import age_metrics, schedule_for
 from backend.schemas.models import Direction as D
 from backend.sumo.decision_trace import DecisionTrace
 from backend.sumo.runner import run_simulation
@@ -175,3 +175,62 @@ def test_v3_partial_failure_propagation(monkeypatch, tmp_path):
     partial = json.loads((out / "mamdani.json").read_text())
     assert partial["status"] == "failed" and partial["events"]
     assert partial["configuration"]["policy"] == FAIR
+
+
+def test_equal_priority_and_service_age_prefer_older_episode():
+    selector = FairSelection(None)
+    selector.observe(1.0, [D.WEST])
+    selector.observe(2.0, [D.SOUTH, D.WEST])
+    selector.admitted(3.0, D.WEST)
+    selector.admitted(4.0, D.SOUTH)
+    selector.admitted(4.0, D.WEST)
+    chosen, detail = selector.choose(
+        5.0, D.NORTH, dict.fromkeys(D, 1), dict.fromkeys(D, 0)
+    )
+    assert detail["fuzzy_ties"] == [D.SOUTH, D.EAST, D.WEST]
+    assert (
+        detail["history"][D.SOUTH]["service_age_s"]
+        == detail["history"][D.WEST]["service_age_s"]
+        == 1
+    )
+    assert (
+        detail["history"][D.WEST]["episode_age_s"]
+        > detail["history"][D.SOUTH]["episode_age_s"]
+    )
+    assert chosen == D.WEST
+    assert detail["reason"] == "fairness_tie"
+
+
+@pytest.mark.parametrize(
+    "current, successor",
+    [
+        (D.NORTH, D.SOUTH),
+        (D.SOUTH, D.EAST),
+        (D.EAST, D.WEST),
+        (D.WEST, D.NORTH),
+    ],
+)
+def test_complete_age_tie_uses_cyclic_successor(current, successor):
+    selector = FairSelection(None)
+    selector.observe(1.0, list(reversed(D)))
+    chosen, detail = selector.choose(
+        2.0, current, dict.fromkeys(D, 1), dict.fromkeys(D, 0)
+    )
+    assert len(detail["fuzzy_ties"]) == 3
+    assert chosen == successor
+    assert detail["reason"] == "rotating_tie"
+
+
+def test_age_reconstruction_preserves_same_timestamp_admissions():
+    # Synthetic trace: the single-junction runner admits at most one vehicle per tick.
+    trace = DecisionTrace()
+    trace.metadata["step_s"] = 0.1
+    trace.intervals = [
+        {"start": 0, "end": 0.5, "state": {"inbound": [D.NORTH, D.WEST]}}
+    ]
+    trace.events = [
+        {"kind": "admission", "time_s": 0.3, "current": d} for d in (D.NORTH, D.WEST)
+    ]
+    peak, presence = age_metrics(trace)
+    assert peak == {D.NORTH: 0.2, D.SOUTH: 0, D.EAST: 0, D.WEST: 0.2}
+    assert presence == {D.NORTH: 0.5, D.SOUTH: 0, D.EAST: 0, D.WEST: 0.5}
