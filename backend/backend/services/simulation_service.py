@@ -5,6 +5,7 @@ import logging
 from threading import Event, Lock
 from uuid import uuid4
 
+from backend.controllers.retention import RULE_SETS
 from backend.core.config import settings
 from backend.core.exceptions import BackendError, ConflictError, NotFoundError, ValidationError
 from backend.schemas.models import (
@@ -41,7 +42,7 @@ class SimulationService:
         if request.controller.kind == "fixed_time":
             if request.controller.plan_id != settings.DEFAULT_PLAN_ID:
                 raise ValidationError("invalid_controller", "Unknown plan_id")
-        elif request.controller.rule_set_id != settings.DEFAULT_RULE_SET_ID:
+        elif request.controller.rule_set_id not in RULE_SETS:
             raise ValidationError("invalid_controller", "Unknown rule_set_id")
         if request.duration_s > settings.MAX_SIMULATION_DURATION_S:
             raise ValidationError("invalid_duration", "Duration must be at most 600 seconds")

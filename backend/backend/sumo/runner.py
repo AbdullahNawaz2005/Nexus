@@ -19,6 +19,7 @@ import traci.constants as tc
 from sumolib.miscutils import getFreeSocketPort
 from traci.exceptions import FatalTraCIError
 
+from backend.controllers.retention import RETENTION, RULE_SETS, MAX_CONTINUOUS_S, renewal
 from backend.controllers.fixed_time import FixedTimeController
 from backend.controllers.fuzzy import MamdaniFuzzyController
 from backend.controllers.safety_supervisor import Phase, SafetySupervisor
@@ -235,6 +236,10 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
     _, sumo_version = connection.getVersion()
     controller = (FixedTimeController() if request.controller.kind == "fixed_time"
                   else MamdaniFuzzyController())
+    policy = request.controller.rule_set_id if request.controller.kind == "mamdani" else None
+    if policy is not None and policy not in RULE_SETS:
+        raise ValueError(f"Unknown rule_set_id: {policy}")
+    green_start = 0.0
     supervisor = SafetySupervisor()
     metric = MetricsCollector(request.duration_s, len(schedule))
     spawns = {spawn.vehicle_id: spawn for spawn in schedule}
@@ -301,6 +306,7 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
         supervisor.update(STEP_S, occupants)
         approach = supervisor.authorized_approach
         if previous_phase != Phase.GREEN and supervisor.phase == Phase.GREEN:
+            green_start = now
             green_until = now + controller.get_green_duration(approach, queues, max_wait)
             if trace is not None:
                 trace.green(now, supervisor, queues, max_wait, green_until - now, controller)
@@ -309,12 +315,23 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
         if supervisor.phase == Phase.GREEN and now >= green_until - 1e-9:
             # A released car still upstream must have time to reach its signal.
             if reserved_car is None or reserved_car.lane not in junction.inbound:
-                target = controller.get_next_approach(queues, max_wait, approach)
-                if trace is not None:
-                    trace.selection(now, supervisor, queues, max_wait, target, controller)
-                supervisor.request_phase_change(target)
-                if trace is not None and supervisor.phase != Phase.GREEN:
-                    trace.event(now, "transition", supervisor, queues, max_wait, previous=Phase.GREEN)
+                extension = 0.0
+                if policy == RETENTION:
+                    extension, reason = renewal(now, green_start, approach, queues, leaders)
+                    if trace is not None:
+                        trace.event(now, "retention_granted" if extension else "retention_denied",
+                                    supervisor, queues, max_wait, reason=reason, renewal_s=extension,
+                                    green_start_s=green_start, continuous_s=round(now - green_start, 9),
+                                    remaining_before_s=max(0.0, round(green_start + MAX_CONTINUOUS_S - now, 9)))
+                if extension:
+                    green_until = now + extension
+                else:
+                    target = controller.get_next_approach(queues, max_wait, approach)
+                    if trace is not None:
+                        trace.selection(now, supervisor, queues, max_wait, target, controller)
+                    supervisor.request_phase_change(target)
+                    if trace is not None and supervisor.phase != Phase.GREEN:
+                        trace.event(now, "transition", supervisor, queues, max_wait, previous=Phase.GREEN)
             elif trace is not None:
                 trace.event(now, "expiry_deferred", supervisor, queues, max_wait)
         if now + 1.0 <= green_until + 1e-9:
