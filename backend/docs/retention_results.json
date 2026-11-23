@@ -1,0 +1,742 @@
+[
+  {
+    "case": "Balanced",
+    "policy": "plan-v1",
+    "seed": 31,
+    "duration": 120,
+    "schedule_sha256": "66e24f1ea80024aa87f99fa9a3e3b43cdfb44ef0f2606ac7d42905ab3ea18549",
+    "demand_vph": [
+      300,
+      300,
+      300,
+      300
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 19.35,
+    "mean_queue_vehicles": 5.4825,
+    "exited_vehicles": 11,
+    "incomplete": 23,
+    "inserted": 34,
+    "scheduled": 34,
+    "green": {
+      "north": 24.0,
+      "south": 24.0,
+      "east": 24.0,
+      "west": 13.0
+    },
+    "clearance": {
+      "yellow": 21.0,
+      "all_red": 14.0
+    },
+    "transitions": 21,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 1,
+    "longest_queued_without_green": {
+      "north": 45.5,
+      "south": 20.4,
+      "east": 56.0,
+      "west": 56.0
+    },
+    "admissions": {
+      "north": 3,
+      "south": 1,
+      "east": 5,
+      "west": 4
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "Balanced",
+    "policy": "ruleset-v1",
+    "seed": 31,
+    "duration": 120,
+    "schedule_sha256": "66e24f1ea80024aa87f99fa9a3e3b43cdfb44ef0f2606ac7d42905ab3ea18549",
+    "demand_vph": [
+      300,
+      300,
+      300,
+      300
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 19.7412,
+    "mean_queue_vehicles": 5.5933,
+    "exited_vehicles": 13,
+    "incomplete": 21,
+    "inserted": 34,
+    "scheduled": 34,
+    "green": {
+      "north": 25.6,
+      "south": 11.0,
+      "east": 21.0,
+      "west": 22.4
+    },
+    "clearance": {
+      "yellow": 24.0,
+      "all_red": 16.0
+    },
+    "transitions": 24,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 1,
+    "longest_queued_without_green": {
+      "north": 44.9,
+      "south": 32.0,
+      "east": 37.2,
+      "west": 32.4
+    },
+    "admissions": {
+      "north": 4,
+      "south": 0,
+      "east": 5,
+      "west": 6
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "Balanced",
+    "policy": "ruleset-v2-retention",
+    "seed": 31,
+    "duration": 120,
+    "schedule_sha256": "66e24f1ea80024aa87f99fa9a3e3b43cdfb44ef0f2606ac7d42905ab3ea18549",
+    "demand_vph": [
+      300,
+      300,
+      300,
+      300
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 19.7412,
+    "mean_queue_vehicles": 5.5933,
+    "exited_vehicles": 13,
+    "incomplete": 21,
+    "inserted": 34,
+    "scheduled": 34,
+    "green": {
+      "north": 25.6,
+      "south": 11.0,
+      "east": 21.0,
+      "west": 22.4
+    },
+    "clearance": {
+      "yellow": 24.0,
+      "all_red": 16.0
+    },
+    "transitions": 24,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 1,
+    "longest_queued_without_green": {
+      "north": 44.9,
+      "south": 32.0,
+      "east": 37.2,
+      "west": 32.4
+    },
+    "admissions": {
+      "north": 4,
+      "south": 0,
+      "east": 5,
+      "west": 6
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "NS-heavy",
+    "policy": "plan-v1",
+    "seed": 101,
+    "duration": 300,
+    "schedule_sha256": "3b27a2e8e10a3e9f50f7d31929bf8b7a1a95ba8132bf5b4bece6e309693a2e3b",
+    "demand_vph": [
+      600,
+      540,
+      180,
+      180
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 38.2348,
+    "mean_queue_vehicles": 19.7547,
+    "exited_vehicles": 50,
+    "incomplete": 105,
+    "inserted": 86,
+    "scheduled": 155,
+    "green": {
+      "north": 60.0,
+      "south": 59.0,
+      "east": 48.0,
+      "west": 48.0
+    },
+    "clearance": {
+      "yellow": 51.0,
+      "all_red": 34.0
+    },
+    "transitions": 51,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 0,
+    "longest_queued_without_green": {
+      "north": 56.0,
+      "south": 56.0,
+      "east": 56.0,
+      "west": 55.2
+    },
+    "admissions": {
+      "north": 13,
+      "south": 15,
+      "east": 13,
+      "west": 12
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "NS-heavy",
+    "policy": "ruleset-v1",
+    "seed": 101,
+    "duration": 300,
+    "schedule_sha256": "3b27a2e8e10a3e9f50f7d31929bf8b7a1a95ba8132bf5b4bece6e309693a2e3b",
+    "demand_vph": [
+      600,
+      540,
+      180,
+      180
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 40.9452,
+    "mean_queue_vehicles": 21.155,
+    "exited_vehicles": 52,
+    "incomplete": 103,
+    "inserted": 97,
+    "scheduled": 155,
+    "green": {
+      "north": 85.1,
+      "south": 64.6,
+      "east": 26.1,
+      "west": 29.2
+    },
+    "clearance": {
+      "yellow": 57.0,
+      "all_red": 38.0
+    },
+    "transitions": 57,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 0,
+    "longest_queued_without_green": {
+      "north": 47.4,
+      "south": 49.9,
+      "east": 71.6,
+      "west": 61.5
+    },
+    "admissions": {
+      "north": 21,
+      "south": 18,
+      "east": 7,
+      "west": 8
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "NS-heavy",
+    "policy": "ruleset-v2-retention",
+    "seed": 101,
+    "duration": 300,
+    "schedule_sha256": "3b27a2e8e10a3e9f50f7d31929bf8b7a1a95ba8132bf5b4bece6e309693a2e3b",
+    "demand_vph": [
+      600,
+      540,
+      180,
+      180
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 40.9452,
+    "mean_queue_vehicles": 21.155,
+    "exited_vehicles": 52,
+    "incomplete": 103,
+    "inserted": 97,
+    "scheduled": 155,
+    "green": {
+      "north": 85.1,
+      "south": 64.6,
+      "east": 26.1,
+      "west": 29.2
+    },
+    "clearance": {
+      "yellow": 57.0,
+      "all_red": 38.0
+    },
+    "transitions": 57,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 0,
+    "longest_queued_without_green": {
+      "north": 47.4,
+      "south": 49.9,
+      "east": 71.6,
+      "west": 61.5
+    },
+    "admissions": {
+      "north": 21,
+      "south": 18,
+      "east": 7,
+      "west": 8
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "EW-heavy",
+    "policy": "plan-v1",
+    "seed": 277,
+    "duration": 300,
+    "schedule_sha256": "03a59cfe06239ebcf9bba2420ce3462d4f628f08647abdc5c03d5a8e93507cfb",
+    "demand_vph": [
+      180,
+      180,
+      540,
+      600
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 46.2273,
+    "mean_queue_vehicles": 20.34,
+    "exited_vehicles": 48,
+    "incomplete": 84,
+    "inserted": 87,
+    "scheduled": 132,
+    "green": {
+      "north": 60.0,
+      "south": 59.0,
+      "east": 48.0,
+      "west": 48.0
+    },
+    "clearance": {
+      "yellow": 51.0,
+      "all_red": 34.0
+    },
+    "transitions": 51,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 0,
+    "longest_queued_without_green": {
+      "north": 56.0,
+      "south": 56.0,
+      "east": 56.0,
+      "west": 56.0
+    },
+    "admissions": {
+      "north": 12,
+      "south": 14,
+      "east": 13,
+      "west": 12
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "EW-heavy",
+    "policy": "ruleset-v1",
+    "seed": 277,
+    "duration": 300,
+    "schedule_sha256": "03a59cfe06239ebcf9bba2420ce3462d4f628f08647abdc5c03d5a8e93507cfb",
+    "demand_vph": [
+      180,
+      180,
+      540,
+      600
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 46.6811,
+    "mean_queue_vehicles": 20.5397,
+    "exited_vehicles": 50,
+    "incomplete": 82,
+    "inserted": 95,
+    "scheduled": 132,
+    "green": {
+      "north": 43.9,
+      "south": 32.8,
+      "east": 65.1,
+      "west": 58.2
+    },
+    "clearance": {
+      "yellow": 60.0,
+      "all_red": 40.0
+    },
+    "transitions": 60,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 0,
+    "longest_queued_without_green": {
+      "north": 73.9,
+      "south": 85.1,
+      "east": 48.7,
+      "west": 49.2
+    },
+    "admissions": {
+      "north": 9,
+      "south": 9,
+      "east": 18,
+      "west": 16
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "EW-heavy",
+    "policy": "ruleset-v2-retention",
+    "seed": 277,
+    "duration": 300,
+    "schedule_sha256": "03a59cfe06239ebcf9bba2420ce3462d4f628f08647abdc5c03d5a8e93507cfb",
+    "demand_vph": [
+      180,
+      180,
+      540,
+      600
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 46.6811,
+    "mean_queue_vehicles": 20.5397,
+    "exited_vehicles": 50,
+    "incomplete": 82,
+    "inserted": 95,
+    "scheduled": 132,
+    "green": {
+      "north": 43.9,
+      "south": 32.8,
+      "east": 65.1,
+      "west": 58.2
+    },
+    "clearance": {
+      "yellow": 60.0,
+      "all_red": 40.0
+    },
+    "transitions": 60,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 0,
+    "longest_queued_without_green": {
+      "north": 73.9,
+      "south": 85.1,
+      "east": 48.7,
+      "west": 49.2
+    },
+    "admissions": {
+      "north": 9,
+      "south": 9,
+      "east": 18,
+      "west": 16
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "North-only",
+    "policy": "plan-v1",
+    "seed": 7,
+    "duration": 120,
+    "schedule_sha256": "e9147326abcf1a5c44971373f15a628f9c4782f87ff8e21e61935e767ed23cee",
+    "demand_vph": [
+      1500,
+      0,
+      0,
+      0
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 18.9365,
+    "mean_queue_vehicles": 8.2058,
+    "exited_vehicles": 3,
+    "incomplete": 49,
+    "inserted": 17,
+    "scheduled": 52,
+    "green": {
+      "north": 24.0,
+      "south": 24.0,
+      "east": 24.0,
+      "west": 13.0
+    },
+    "clearance": {
+      "yellow": 21.0,
+      "all_red": 14.0
+    },
+    "transitions": 21,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 6,
+    "longest_queued_without_green": {
+      "north": 55.8,
+      "south": 0,
+      "east": 0,
+      "west": 0
+    },
+    "admissions": {
+      "north": 3,
+      "south": 0,
+      "east": 0,
+      "west": 0
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "North-only",
+    "policy": "ruleset-v1",
+    "seed": 7,
+    "duration": 120,
+    "schedule_sha256": "e9147326abcf1a5c44971373f15a628f9c4782f87ff8e21e61935e767ed23cee",
+    "demand_vph": [
+      1500,
+      0,
+      0,
+      0
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 8.5077,
+    "mean_queue_vehicles": 3.6867,
+    "exited_vehicles": 11,
+    "incomplete": 41,
+    "inserted": 25,
+    "scheduled": 52,
+    "green": {
+      "north": 57.0,
+      "south": 33.0,
+      "east": 0,
+      "west": 0
+    },
+    "clearance": {
+      "yellow": 18.0,
+      "all_red": 12.0
+    },
+    "transitions": 18,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 3,
+    "longest_queued_without_green": {
+      "north": 21.0,
+      "south": 0,
+      "east": 0,
+      "west": 0
+    },
+    "admissions": {
+      "north": 13,
+      "south": 0,
+      "east": 0,
+      "west": 0
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "North-only",
+    "policy": "ruleset-v2-retention",
+    "seed": 7,
+    "duration": 120,
+    "schedule_sha256": "e9147326abcf1a5c44971373f15a628f9c4782f87ff8e21e61935e767ed23cee",
+    "demand_vph": [
+      1500,
+      0,
+      0,
+      0
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 7.8115,
+    "mean_queue_vehicles": 3.385,
+    "exited_vehicles": 12,
+    "incomplete": 40,
+    "inserted": 26,
+    "scheduled": 52,
+    "green": {
+      "north": 57.0,
+      "south": 33.0,
+      "east": 0,
+      "west": 0
+    },
+    "clearance": {
+      "yellow": 18.0,
+      "all_red": 12.0
+    },
+    "transitions": 18,
+    "grants": 2,
+    "granted_s": 4.0,
+    "empty_targets": 3,
+    "longest_queued_without_green": {
+      "north": 19.8,
+      "south": 0,
+      "east": 0,
+      "west": 0
+    },
+    "admissions": {
+      "north": 13,
+      "south": 0,
+      "east": 0,
+      "west": 0
+    },
+    "renewal_times": [
+      51.7,
+      94.4
+    ]
+  },
+  {
+    "case": "Late competitor",
+    "policy": "plan-v1",
+    "seed": 7,
+    "duration": 120,
+    "schedule_sha256": "4f956aac04285fc285ff0e5f6fd8d571f929fd7ead72ea607092a0c7863d0a64",
+    "demand_vph": [
+      1500,
+      0,
+      0,
+      0
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 19.3491,
+    "mean_queue_vehicles": 8.5458,
+    "exited_vehicles": 4,
+    "incomplete": 49,
+    "inserted": 18,
+    "scheduled": 53,
+    "green": {
+      "north": 24.0,
+      "south": 24.0,
+      "east": 24.0,
+      "west": 13.0
+    },
+    "clearance": {
+      "yellow": 21.0,
+      "all_red": 14.0
+    },
+    "transitions": 21,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 5,
+    "longest_queued_without_green": {
+      "north": 55.8,
+      "south": 0,
+      "east": 40.8,
+      "west": 0
+    },
+    "admissions": {
+      "north": 3,
+      "south": 0,
+      "east": 1,
+      "west": 0
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "Late competitor",
+    "policy": "ruleset-v1",
+    "seed": 7,
+    "duration": 120,
+    "schedule_sha256": "4f956aac04285fc285ff0e5f6fd8d571f929fd7ead72ea607092a0c7863d0a64",
+    "demand_vph": [
+      1500,
+      0,
+      0,
+      0
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 9.0038,
+    "mean_queue_vehicles": 3.9767,
+    "exited_vehicles": 12,
+    "incomplete": 41,
+    "inserted": 26,
+    "scheduled": 53,
+    "green": {
+      "north": 57.0,
+      "south": 22.0,
+      "east": 11.0,
+      "west": 0
+    },
+    "clearance": {
+      "yellow": 18.0,
+      "all_red": 12.0
+    },
+    "transitions": 18,
+    "grants": 0,
+    "granted_s": 0,
+    "empty_targets": 2,
+    "longest_queued_without_green": {
+      "north": 21.0,
+      "south": 0,
+      "east": 36.1,
+      "west": 0
+    },
+    "admissions": {
+      "north": 13,
+      "south": 0,
+      "east": 1,
+      "west": 0
+    },
+    "renewal_times": []
+  },
+  {
+    "case": "Late competitor",
+    "policy": "ruleset-v2-retention",
+    "seed": 7,
+    "duration": 120,
+    "schedule_sha256": "4f956aac04285fc285ff0e5f6fd8d571f929fd7ead72ea607092a0c7863d0a64",
+    "demand_vph": [
+      1500,
+      0,
+      0,
+      0
+    ],
+    "network_sha256": "1d95258c94a0dad936ffedef6df6b6dfa0b9f00259f657b556e839083aa327af",
+    "sumo_version": "SUMO 1.28.0",
+    "step_s": 0.1,
+    "mean_stopped_s": 9.1925,
+    "mean_queue_vehicles": 4.06,
+    "exited_vehicles": 12,
+    "incomplete": 41,
+    "inserted": 26,
+    "scheduled": 53,
+    "green": {
+      "north": 57.0,
+      "south": 22.0,
+      "east": 11.0,
+      "west": 0
+    },
+    "clearance": {
+      "yellow": 18.0,
+      "all_red": 12.0
+    },
+    "transitions": 18,
+    "grants": 1,
+    "granted_s": 2.0,
+    "empty_targets": 2,
+    "longest_queued_without_green": {
+      "north": 21.0,
+      "south": 0,
+      "east": 38.0,
+      "west": 0
+    },
+    "admissions": {
+      "north": 13,
+      "south": 0,
+      "east": 1,
+      "west": 0
+    },
+    "renewal_times": [
+      51.7
+    ]
+  }
+]

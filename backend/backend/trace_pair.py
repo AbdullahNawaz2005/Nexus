@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 from threading import Event
 
+from backend.controllers.retention import BASELINE, RULE_SETS
 from backend.evaluate import SCENARIOS
 from backend.schemas.models import Direction, SimulationRequest, TrafficDemand
 from backend.sumo.decision_trace import DecisionTrace
@@ -20,12 +21,13 @@ def main():
     parser.add_argument("--scenario", choices=SCENARIOS, default="Balanced")
     parser.add_argument("--seed", type=int, default=31)
     parser.add_argument("--duration", type=int, default=120)
+    parser.add_argument("--rule-set", choices=RULE_SETS, default=BASELINE)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
     demand = dict(zip(Direction, SCENARIOS[args.scenario]))
     schedule = TrafficDemandGenerator(TrafficDemand.model_validate(demand), args.seed, args.duration).generate_schedule()
     digest = hashlib.sha256(json.dumps([asdict(v) for v in schedule]).encode()).hexdigest()
-    for config in (dict(kind="fixed_time", plan_id="plan-v1"), dict(kind="mamdani", rule_set_id="ruleset-v1")):
+    for config in (dict(kind="fixed_time", plan_id="plan-v1"), dict(kind="mamdani", rule_set_id=args.rule_set)):
         request = SimulationRequest(network_id="junction-v1", controller=config, seed=args.seed,
                                     demand=demand, duration_s=args.duration, analysis_job_id=None)
         trace = DecisionTrace()
