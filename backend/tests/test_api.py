@@ -14,7 +14,7 @@ from backend.sumo import runner
 from tests.test_sumo import make_request
 
 API = "/api/v1"
-FRONTEND = Path(__file__).resolve().parents[2] / "Ai Project"
+FRONTEND = Path(__file__).resolve().parents[2] / "frontend"
 
 
 @pytest.fixture
@@ -270,3 +270,4 @@ def test_submission_retry_reuses_real_job_and_rejects_changed_inputs(client, sum
     (process, workdir), = sumo_processes
     assert process.poll() is not None
     assert not workdir.exists()
+
