@@ -32,3 +32,24 @@ def test_trace_parity(rates, adaptive):
         if event["kind"] == "green_budget" and adaptive:
             assert event["requested_s"] == pytest.approx(6 + event["extension_s"])
 
+
+def test_partial_export_preserves_safety_failure(monkeypatch, tmp_path):
+    import json
+    import sys
+    from backend import trace_pair
+    from backend.sumo.runner import SafetyViolation
+
+    def fail(request, schedule, cancel, *, capture_replay, trace):
+        trace.metadata["step_s"] = 0.1
+        raise SafetyViolation("injected reservation breach")
+
+    destination = tmp_path / "failed"
+    monkeypatch.setattr(sys, "argv", ["trace_pair", str(destination)])
+    monkeypatch.setattr(trace_pair, "run_simulation", fail)
+    with pytest.raises(SafetyViolation, match="injected reservation breach"):
+        trace_pair.main()
+    partial = json.loads((destination / "fixed_time.json").read_text())
+    assert partial["status"] == "failed"
+    assert partial["error_type"] == "SafetyViolation"
+    assert partial["configuration"]["step_s"] == 0.1
+    assert "metrics" not in partial
