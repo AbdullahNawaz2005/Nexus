@@ -12,7 +12,7 @@ FROM python:3.12-slim
 WORKDIR /app
 # SUMO's binaries link to X11 and GL even when they run without a window.
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libexpat1 libgl1 libx11-6 libxext6 libxrender1 \
+    && apt-get install -y --no-install-recommends libatomic1 libexpat1 libgl1 libx11-6 libxext6 libxrender1 \
     && rm -rf /var/lib/apt/lists/*
 COPY backend/requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt eclipse-sumo==1.28.0 sumo-data==1.28.0
