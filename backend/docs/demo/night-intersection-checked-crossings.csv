@@ -1,0 +1,20 @@
+approach,timestamp_s,gate_fraction,visual_identity
+North,0.28,0.55,white van
+North,1.78,0.16,dark left-lane car
+North,2.15,0.73,silver car
+North,3.72,0.95,white curb-side car
+South,30.83,0.50,dark center-lane car
+South,31.05,0.78,white right-lane vehicle
+South,32.25,0.12,silver left-lane car
+South,33.48,0.40,dark center-lane car
+South,33.60,0.67,white adjacent vehicle
+South,35.78,0.46,dark center-lane car
+South,36.02,0.14,dark left-lane car with bright front
+East,48.15,0.20,black left-lane car
+East,48.30,0.40,blue and yellow truck
+East,50.15,0.22,red pickup
+East,51.72,0.35,white van in center lane
+East,52.85,0.23,white vehicle in left lane
+East,53.83,0.40,white pickup with dark bed
+West,73.85,0.26,black vehicle in left center lane
+West,74.70,0.45,black vehicle in right center lane

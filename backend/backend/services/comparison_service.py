@@ -11,11 +11,12 @@ def compare_runs(body: ComparisonRequest, service: SimulationService) -> Compari
     if (
         fixed.network_id != adaptive.network_id or fixed.demand != adaptive.demand
         or fixed.seed != adaptive.seed or fixed.duration_s != adaptive.duration_s
+        or fixed.analysis_job_id != adaptive.analysis_job_id
         or fixed_output.network_hash != adaptive_output.network_hash
         or fixed_output.sumo_version != adaptive_output.sumo_version
         or fixed_output.schedule != adaptive_output.schedule
     ):
-        raise ConflictError("run_mismatch", "Runs must match network, demand, seed, duration and schedule")
+        raise ConflictError("run_mismatch", "Runs must match network, demand, seed, duration, analysis source and schedule")
     return ComparisonResult(
         runs=ComparisonRuns(fixed_run_id=body.fixed_run_id, adaptive_run_id=body.adaptive_run_id),
         network_id=fixed.network_id, demand=fixed.demand, duration_s=fixed.duration_s, seed=fixed.seed,

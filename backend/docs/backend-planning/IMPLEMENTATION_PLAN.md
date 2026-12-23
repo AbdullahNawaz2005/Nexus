@@ -1,4 +1,4 @@
-# TRAFFIC.AI — Backend Implementation Plan & Engineering Handoff
+# Nexus — Backend Implementation Plan & Engineering Handoff
 
 **Document Version:** 1.0.0  
 **Target Audience:** Downstream Engineering Agent (Claude Opus 4.6)  
@@ -11,7 +11,7 @@
 
 ## 1. Executive Summary & Downstream Agent Briefing
 
-This document serves as the implementation-ready blueprint for engineering the TRAFFIC.AI backend in Python using **FastAPI**, **Pydantic v2**, **Eclipse SUMO / TraCI**, **NumPy**, and **Pytest**.
+This document serves as the implementation-ready blueprint for engineering the Nexus backend in Python using **FastAPI**, **Pydantic v2**, **Eclipse SUMO / TraCI**, **NumPy**, and **Pytest**.
 
 ### Confirmed Repository Facts vs. Proposed Architecture Decisions
 

@@ -1,10 +1,10 @@
-# TRAFFIC.AI — Premium Frontend Implementation Brief
+# Nexus — Premium Frontend Implementation Brief
 
 ## Mission
-Implement the complete TRAFFIC.AI frontend in the existing repository. This is an implementation task, not just a plan. Audit existing code, implement all pages and interactions, run the application, inspect it in a browser, repair defects, and report verified results. Do not implement the Python backend, YOLO, ByteTrack, fuzzy inference engine, or SUMO now. Make their future integration straightforward.
+Implement the complete Nexus frontend in the existing repository. This is an implementation task, not just a plan. Audit existing code, implement all pages and interactions, run the application, inspect it in a browser, repair defects, and report verified results. Do not implement the Python backend, YOLO, ByteTrack, fuzzy inference engine, or SUMO now. Make their future integration straightforward.
 
 ## Product
-TRAFFIC.AI analyzes prerecorded intersection footage, estimates available traffic demand, visualizes a four-way intersection, and compares fixed-time traffic signal control with a Mamdani fuzzy adaptive controller. Future backend: FastAPI + YOLO + ByteTrack + SUMO/TraCI. Current scope: responsive React frontend with clearly identified, deterministic demonstration data.
+Nexus analyzes prerecorded intersection footage, estimates available traffic demand, visualizes a four-way intersection, and compares fixed-time traffic signal control with a Mamdani fuzzy adaptive controller. Future backend: FastAPI + YOLO + ByteTrack + SUMO/TraCI. Current scope: responsive React frontend with clearly identified, deterministic demonstration data.
 
 ## References and environment
 - Figma reference: https://www.figma.com/design/UVb5dHdOQrnjtNE42GuHjg

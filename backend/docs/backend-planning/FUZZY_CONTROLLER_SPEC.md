@@ -1,4 +1,4 @@
-# TRAFFIC.AI — Genuine Mamdani Fuzzy Adaptive Controller Specification
+# Nexus — Genuine Mamdani Fuzzy Adaptive Controller Specification
 
 **Document Version:** 1.0.0  
 **Target Audience:** AI/ML Engineers, Downstream Engineering Agent (Claude Opus 4.6)  

@@ -115,7 +115,8 @@ def test_api_real_replay_and_comparisons(client):
     assert_frontend_contract(validations)
 
 
-def test_envelopes_and_deferred_analysis_routes(client):
+def test_envelopes_and_unconfigured_analysis_routes(client, monkeypatch, tmp_path):
+    monkeypatch.setenv('TRAFFIC_MODEL', str(tmp_path / 'missing.pt'))
     body = make_request().model_dump(mode="json")
     invalid = client.post(f"{API}/simulations", json={**body, "demand": {"north": -1}})
     missing = client.get(f"{API}/simulations/missing")
@@ -139,7 +140,11 @@ def test_envelopes_and_deferred_analysis_routes(client):
     created = client.post(f"{API}/analysis-jobs", files={"video": ("clip.mp4", b"video", "video/mp4")})
     assert created.status_code == 202
     url = f"{API}/analysis-jobs/{created.json()['id']}"
-    failed = client.get(url).json()
+    for _ in range(200):
+        failed = client.get(url).json()
+        if failed["status"] == "failed":
+            break
+        time.sleep(0.01)
     assert failed["status"] == "failed" and failed["error"]["code"] == "analysis_unavailable"
     assert client.post(url + "/cancel").json() == failed
     assert_frontend_contract(
@@ -271,3 +276,16 @@ def test_submission_retry_reuses_real_job_and_rejects_changed_inputs(client, sum
     assert process.poll() is not None
     assert not workdir.exists()
 
+
+
+def test_hosted_mode_serves_frontend_and_declines_video(tmp_path, monkeypatch):
+    (tmp_path / "index.html").write_text("<title>Nexus</title>")
+    monkeypatch.setenv("TRAFFIC_STATIC_DIR", str(tmp_path))
+    monkeypatch.setenv("TRAFFIC_VISION_ENABLED", "0")
+    with TestClient(create_app()) as client:
+        assert "Nexus" in client.get("/").text
+        assert client.get("/openapi.json").json()["info"]["title"]
+        assert client.get("/api/v1/simulations/missing").json()["error"]["code"] == "not_found"
+        response = client.post("/api/v1/analysis-jobs", files={"video": ("a.mp4", b"x", "video/mp4")})
+        assert response.status_code == 503
+        assert response.json()["error"]["code"] == "analysis_unavailable"

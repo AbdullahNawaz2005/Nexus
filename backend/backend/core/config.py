@@ -8,7 +8,7 @@ from pathlib import Path
 
 class Settings:
     API_V1_PREFIX: str = "/api/v1"
-    PROJECT_NAME: str = "TRAFFIC.AI Backend"
+    PROJECT_NAME: str = "Nexus Backend"
     SUMO_BINARY: str = os.environ.get("SUMO_BINARY", "sumo")
     SUMO_STEP_LENGTH: float = 0.1
     DEFAULT_NETWORK_ID: str = "junction-v1"

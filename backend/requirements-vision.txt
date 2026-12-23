@@ -1,0 +1,7 @@
+# Install torch/torchvision explicitly first for your host.
+ultralytics==8.3.230
+av==16.1.0
+opencv-python==4.12.0.88
+lap==0.5.14
+numpy==2.2.6
+psutil==7.2.2

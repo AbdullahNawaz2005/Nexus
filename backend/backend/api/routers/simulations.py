@@ -4,6 +4,7 @@ from fastapi import APIRouter, Header, Request
 
 from backend.core.exceptions import BackendError
 from backend.schemas.models import ReplayPage, SimulationJobQueued, SimulationRequest, SimulationStatus
+from backend.services.video_demand import validate_video_demand
 
 router = APIRouter(prefix="/simulations", tags=["simulations"])
 
@@ -20,6 +21,7 @@ def submit(
             raise BackendError("analysis_job_not_found", "Analysis job not found", 404)
         if analysis_job.status != "succeeded":
             raise BackendError("analysis_not_ready", "Analysis job has not succeeded", 409)
+        validate_video_demand(body, analysis_job.result)
     return request.app.state.simulations.submit(body, idempotency_key)
 
 

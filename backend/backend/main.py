@@ -1,4 +1,4 @@
-"""TRAFFIC.AI FastAPI entry point."""
+"""Nexus FastAPI entry point."""
 from contextlib import asynccontextmanager
 import logging
 import os
@@ -9,11 +9,13 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException
 from starlette.concurrency import run_in_threadpool
+from starlette.staticfiles import StaticFiles
 
 from backend.api.routers import analysis, comparisons, simulations
 from backend.core.config import settings
 from backend.core.exceptions import BackendError
 from backend.schemas.models import ApiErrorResponse, ErrorDetail
+from backend.services.analysis_service import AnalysisService
 from backend.services.simulation_service import SimulationService
 
 logger = logging.getLogger(__name__)
@@ -22,10 +24,11 @@ logger = logging.getLogger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     app.state.simulations = SimulationService()
-    app.state.analysis_jobs = {}
+    app.state.analysis_jobs = AnalysisService()
     try:
         yield
     finally:
+        await run_in_threadpool(app.state.analysis_jobs.shutdown)
         await run_in_threadpool(app.state.simulations.shutdown)
 
 
@@ -71,6 +74,10 @@ def create_app() -> FastAPI:
             router, prefix=settings.API_V1_PREFIX,
             responses={status: {"model": ApiErrorResponse} for status in (400, 404, 409, 415, 422, 500, 503)},
         )
+    static_dir = os.getenv("TRAFFIC_STATIC_DIR")
+    if static_dir:
+        # Mounted last so the API and docs routes take precedence.
+        app.mount("/", StaticFiles(directory=static_dir, html=True), name="frontend")
     return app
 
 

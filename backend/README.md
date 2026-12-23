@@ -1,12 +1,12 @@
-# TRAFFIC.AI Backend
+# Nexus Backend
 
-FastAPI backend for the TRAFFIC.AI intersection. Simulation, metrics and replay
+FastAPI backend for the Nexus intersection. Simulation, metrics and replay
 come from SUMO over TraCI. The existing frontend demo can run independently.
 
 ## Start
 
 ```powershell
-Set-Location 'F:\Nust Assignments\Semester 3\AI\AI project backend'
+cd backend
 $env:SUMO_HOME = 'C:\Program Files (x86)\SUMO'
 .\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
@@ -15,7 +15,7 @@ Use SUMO and netconvert 1.28.0. If the existing virtual environment needs its
 dependencies restored, run `.\.venv\Scripts\python.exe -m pip install -r requirements.txt`.
 OpenAPI is at `http://127.0.0.1:8000/docs`. The API prefix is `/api/v1`.
 Local Vite origins are allowed. Set `TRAFFIC_CORS_ORIGINS` to a comma-separated list of any additional exact origins.
-See the [frontend startup and comparison walkthrough](../Ai%20Project/README.md) for the complete application at `http://127.0.0.1:5173/`.
+See the [installation and demonstration walkthrough](../README.md) for the complete application at `http://127.0.0.1:5173/`.
 
 | Method | Path under `/api/v1` | Result |
 |---|---|---|
@@ -25,15 +25,17 @@ See the [frontend startup and comparison walkthrough](../Ai%20Project/README.md)
 | GET | `/simulations/{job_id}/replay?cursor=…` | Up to 100 full snapshots from a successful run |
 | POST | `/comparisons` | Metrics from matched fixed-time and Mamdani runs |
 | POST | `/analysis-jobs` | 202 job ID for a valid upload |
-| GET | `/analysis-jobs/{job_id}` | Deferred-feature failure for a valid upload |
-| POST | `/analysis-jobs/{job_id}/cancel` | Current terminal state |
+| POST | `/analysis-jobs/calibration/validate` | Validate a saved calibration before upload |
+| GET | `/analysis-jobs/{job_id}` | Analysis state and progress |
+| POST | `/analysis-jobs/{job_id}/cancel` | Cancel queued or running analysis |
+| GET | `/analysis-jobs/{job_id}/artifacts/{name}` | Download a successful analysis artifact |
 
 Send `junction-v1` with `fixed_time` and `plan-v1`, or `mamdani` and `ruleset-v1`.
-Use `"analysis_job_id": null` for simulations with manually supplied demand. Jobs
+Use `"analysis_job_id": null` for manual demand, or supply a successful calibrated analysis ID and its accepted rates. Enter explicit demand for unsupported directions. See the [measurement contract](docs/PHASE_4_2_CAMERA_MEASUREMENT.md). Jobs
 run one at a time and job results and replay frames live in server memory until
 restart. Each run uses a temporary directory that is removed after SUMO exits.
 Requests are limited to 600 seconds and 20,000 expected arrivals. Use a single
-Uvicorn worker for the in-memory registry. Video processing is deferred.
+Uvicorn worker for the in-memory registry. See [recorded video tracking](docs/PHASE_4_1_RECORDED_VIDEO.md) for optional inference setup.
 
 ## Test
 

@@ -1,6 +1,6 @@
-# TRAFFIC.AI | Mandatory Design and Simulation Overhaul
+# Nexus | Mandatory Design and Simulation Overhaul
 
-You are working in the existing TRAFFIC.AI React + TypeScript + Vite + Tailwind repository. The first implementation works technically, but the user rejects its visual design, information architecture, and simplistic intersection behavior. This is an implementation task, NOT an advisory review. Implement improvements in the existing codebase, keep the four routes Dashboard, Video Analysis, Simulation, Results, and preserve functioning workflows, tests, and data-provenance honesty. Do not simply produce a plan. Do not replace working logic with a decorative mockup.
+You are working in the existing Nexus React + TypeScript + Vite + Tailwind repository. The first implementation works technically, but the user rejects its visual design, information architecture, and simplistic intersection behavior. This is an implementation task, NOT an advisory review. Implement improvements in the existing codebase, keep the four routes Dashboard, Video Analysis, Simulation, Results, and preserve functioning workflows, tests, and data-provenance honesty. Do not simply produce a plan. Do not replace working logic with a decorative mockup.
 
 ## 1. Required design-skill discovery and application
 

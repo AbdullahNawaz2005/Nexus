@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { Activity, ArrowRight, MapPin, Pause, Play, RotateCcw } from "lucide-react";
 import type { ComparisonResult, Metrics, SimulationRequest, SimulationStatus, TrafficDemand } from "./api/contracts";
 import { Junction } from "./Junction";
-import { compass, controllerNames, isActive, liveError, percentDifference, realPresets, roles, type Completed, type Role } from "./live";
+import { compass, controllerNames, isActive, liveError, percentDifference, realPresets, roles, videoDemandFields, videoSource, type Completed, type Role } from "./live";
 import { loadReplay, sampleReplay, type WireFrame } from "./replay";
 import type { LiveWorkspace } from "./useLiveWorkspace";
 
@@ -19,7 +19,6 @@ export function LiveDashboard({ live }: { live: LiveWorkspace }) {
   return <>
     <div className="project">
       <div className="project-copy">
-        <small>REAL SUMO</small>
         <h2>Traffic junction</h2>
         <p>{result ? live.latest?.scenario + " · " + controllerLabel(result.request)
           : live.latest && !observation ? "Checking your latest run…" : "No completed runs in this session."}</p>
@@ -104,8 +103,13 @@ function statusLabel(status: SimulationStatus) {
 
 export function LiveSimulation({ live }: { live: LiveWorkspace }) {
   const batch = live.batch;
-  const [scenario, setScenario] = useState(batch?.scenario ?? "Balanced Traffic");
-  const [demand, setDemand] = useState(() => compass.map(d => String((batch?.base.demand ?? realPresets["Balanced Traffic"])[d])));
+  const draft = live.video;
+  const hasVideo = draft && (draft.pending || batch?.base.analysis_job_id === draft.id);
+  const [scenario, setScenario] = useState(hasVideo ? videoSource
+    : batch?.scenario === videoSource ? "Custom" : batch?.scenario ?? "Balanced Traffic");
+  const [demand, setDemand] = useState(() => hasVideo ? videoDemandFields(draft, batch?.base)
+    : compass.map(d => String((batch?.base.demand ?? realPresets["Balanced Traffic"])[d])));
+  const video = scenario === videoSource ? draft : undefined;
   const [role, setRole] = useState<Role>(batch?.requested[0] ?? "fixed");
   const [seed, setSeed] = useState(String(batch?.base.seed ?? 42));
   const [duration, setDuration] = useState(String(batch?.base.duration_s ?? 120));
@@ -136,7 +140,7 @@ export function LiveSimulation({ live }: { live: LiveWorkspace }) {
     const pair = (event.nativeEvent as SubmitEvent).submitter?.getAttribute("value") === "pair";
     setSelected(undefined);
     void live.start(scenario, {
-      network_id: "junction-v1", seed: runSeed, duration_s: seconds, analysis_job_id: null,
+      network_id: "junction-v1", seed: runSeed, duration_s: seconds, analysis_job_id: video?.id ?? null,
       demand: { north: values[0], south: values[1], east: values[2], west: values[3] },
     }, pair ? roles : [role]);
   }
@@ -145,27 +149,37 @@ export function LiveSimulation({ live }: { live: LiveWorkspace }) {
   return <div className="simgrid live-simgrid">
     <LiveReplay key={run?.id ?? "empty"} run={run} api={live.api} />
     <section className="live-settings">
-      <small>REAL SUMO</small><h3>Simulation settings</h3>
+      <h2 className="section-heading">Simulation settings</h2>
       <form onSubmit={submit}>
         <fieldset disabled={locked}>
           <label>Traffic source
             <select value={scenario} onChange={event => {
               const value = event.target.value;
               setScenario(value);
-              if (realPresets[value]) setDemand(compass.map(d => String(realPresets[value][d])));
+              if (value === videoSource && draft) setDemand(videoDemandFields(draft, batch?.base));
+              else if (Object.hasOwn(realPresets, value)) setDemand(compass.map(d => String(realPresets[value][d])));
             }}>
               {Object.keys(realPresets).map(name => <option key={name}>{name}</option>)}
               <option>Custom</option>
+              {draft && <option>{videoSource}</option>}
             </select>
           </label>
+          {video && <p className="measurement-note">
+            Video rates are estimates from the clip. Enter a manual rate for each other approach, including an explicit zero where appropriate.
+          </p>}
           <div className="fields">
-            {compass.map((direction, i) => <label key={direction}>{cap(direction)} (veh/h)
-              <input type="number" required min={0} step="any" value={demand[i]} onChange={event => {
-                const value = event.target.value;
-                setDemand(previous => previous.map((entry, j) => i === j ? value : entry));
-                setScenario("Custom");
-              }} />
-            </label>)}
+            {compass.map((direction, i) => {
+              const measured = video?.demand[direction] !== undefined;
+              return <label key={direction}>{cap(direction)} (veh/h)
+                <input type="number" required min={0} step="any" value={demand[i]} readOnly={measured}
+                  onChange={event => {
+                    const value = event.target.value;
+                    setDemand(previous => previous.map((entry, j) => i === j ? value : entry));
+                    if (!video) setScenario("Custom");
+                  }} />
+                {video && <small>{measured ? "From video" : "Manual rate required"}</small>}
+              </label>;
+            })}
           </div>
           <div className="fields run-fields">
             <label>Seed<input type="number" min={0} max={Number.MAX_SAFE_INTEGER} required step={1} value={seed}
@@ -296,12 +310,12 @@ export function LiveResults({ live }: { live: LiveWorkspace }) {
   return <>
     {live.comparison ? <Comparison comparison={live.comparison} scenario={live.batch?.scenario ?? ""} /> :
       runs.length ? <div className="live-run-results">{runs.map(run => <section key={run.id}>
-        <small>REAL SUMO</small><h3>{controllerLabel(run.result.request)}</h3>
+        <h3>{controllerLabel(run.result.request)}</h3>
         <p>{completed.length ? live.batch?.scenario : live.latest?.scenario} · Seed {run.result.request.seed} · {run.result.request.duration_s} s</p>
         <MetricList metrics={run.result.metrics} duration={run.result.request.duration_s} />
         <details className="model-note"><summary>Demand by direction</summary><DemandBars demand={run.result.request.demand} /></details>
       </section>)}</div> :
-      <section><Activity size={20} /><h3>No completed runs</h3><p>Run a controller or select Compare controllers in Simulation.</p></section>}
+      <section><Activity size={20} /><h2 className="section-heading">No completed runs</h2><p>Run a controller or select Compare controllers in Simulation.</p></section>}
     {!live.comparison && runs.length > 0 && <p className="measurement-note">
       Stopped time counts inbound vehicles at or below 0.1 m/s, divided by scheduled arrivals. Queue averages the same stopped count over the run. Throughput scales completed trips to one observation hour.
     </p>}

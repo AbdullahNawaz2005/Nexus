@@ -30,6 +30,7 @@ from backend.schemas.models import (
     Direction, Metrics, ReplayFrame, SimulationRequest, TurnType, VehicleTrajectory,
 )
 from backend.sumo.network import NetworkGenerator, _ROUTE_MAP
+from backend.sumo.frame_store import FrameStore
 from backend.traffic.generator import VehicleSpawn
 
 TLS_ID = "center"
@@ -201,7 +202,7 @@ class Junction:
 @dataclass(slots=True)
 class RunOutput:
     metrics: Metrics
-    frames: list[ReplayFrame]
+    frames: FrameStore
     schedule: tuple[VehicleSpawn, ...]
     network_hash: str
     sumo_version: str
@@ -222,7 +223,7 @@ def run_simulation(
     trace=None,
 ) -> RunOutput:
     _check_cancel(cancel)
-    with TemporaryDirectory(prefix="traffic-ai-") as directory:
+    with TemporaryDirectory(prefix="nexus-") as directory:
         generator = NetworkGenerator(Path(directory))
         net = generator.generate()
         _check_cancel(cancel)
@@ -252,7 +253,7 @@ def _step(request, schedule, cancel, progress, junction: Junction, capture_repla
         if fair is not None:
             trace.metadata.update(policy=policy, threshold_s=fair.threshold)
         trace.start(junction.network_hash, sumo_version, STEP_S, supervisor, green_until, controller)
-    frames = []
+    frames = FrameStore()
     if capture_replay:
         frames.append(ReplayFrame(time_s=0, signals=supervisor.get_signal_states(), vehicles=[]))
     occupied_steps = peak_occupancy = queued_count = inserted_vehicles = 0

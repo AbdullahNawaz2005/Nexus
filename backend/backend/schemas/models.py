@@ -4,7 +4,7 @@ from __future__ import annotations
 from enum import Enum
 from typing import Dict, List, Literal, Optional, Union
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_serializer, model_validator
 
 
 # ── Enums ──────────────────────────────────────────────────────────────────
@@ -170,10 +170,37 @@ class ReplayPage(BaseModel):
 
 # ── Video analysis ─────────────────────────────────────────────────────────
 
+class ApproachMeasurements(BaseModel):
+    model_config = ConfigDict(allow_inf_nan=False)
+    observed_tracks: int | None = Field(None, ge=0)
+    inbound_count: int = Field(ge=0)
+    peak_queued_vehicles: int = Field(ge=0)
+    peak_stopped_vehicles: int = Field(ge=0)
+    waiting_vehicle_seconds: float = Field(ge=0)
+
+
+class TrafficMeasurementResult(BaseModel):
+    valid_samples: int = Field(ge=0)
+    invalid_timestamp_samples: int = Field(ge=0)
+    approaches: Dict[Literal["North", "South", "East", "West"], ApproachMeasurements]
+    observation_s: float | None = Field(None, ge=0, allow_inf_nan=False)
+
+
 class VideoAnalysisResult(BaseModel):
-    duration_s: float = Field(..., gt=0.0)
+    duration_s: float = Field(..., gt=0.0, allow_inf_nan=False)
     unique_vehicles: int = Field(..., ge=0)
     observed_demand: Dict[str, float] = Field(default_factory=dict)
+    traffic_measurements: Optional[TrafficMeasurementResult] = None
+    demand_exclusions: Dict[Direction, str] | None = None
+
+    @model_serializer(mode="wrap")
+    def serialize_result(self, handler):
+        result = handler(self)
+        if self.traffic_measurements is None:
+            result.pop("traffic_measurements", None)
+        if self.demand_exclusions is None:
+            result.pop("demand_exclusions", None)
+        return result
 
 
 class VideoAnalysisJobQueued(BaseModel):

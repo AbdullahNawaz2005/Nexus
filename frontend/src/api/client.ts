@@ -1,5 +1,5 @@
 import type { z } from "zod";
-import type * as Wire from "./contracts.ts";
+import * as Wire from "./contracts.ts";
 type Contracts = typeof Wire;
 export class ApiError extends Error {
   constructor(message:string, readonlyStatus:number){super(message);this.status=readonlyStatus}
@@ -11,13 +11,12 @@ export function createTrafficApi(baseUrl:string, transport:typeof fetch=fetch){
   async function request<T extends z.ZodType>(
     path:string, schema:(contracts:Contracts)=>T, init:RequestInit|((contracts:Contracts)=>RequestInit),
   ){
-    const contracts = await import("./contracts.ts");
-    const options = typeof init === "function" ? init(contracts) : init;
+    const options = typeof init === "function" ? init(Wire) : init;
     options.signal?.throwIfAborted();
     const response=await transport(new URL(base.pathname.replace(/\/$/,"")+path,base),options);
     const body:unknown=await response.json().catch(()=>null);
-    if(!response.ok){const parsed=contracts.apiError.safeParse(body);throw new ApiError(parsed.success?parsed.data.error.message:"Request failed ("+response.status+")",response.status)}
-    return schema(contracts).parse(body);
+    if(!response.ok){const parsed=Wire.apiError.safeParse(body);throw new ApiError(parsed.success?parsed.data.error.message:"Request failed ("+response.status+")",response.status)}
+    return schema(Wire).parse(body);
   }
   const json=(body:unknown,signal?:AbortSignal,key?:string):RequestInit=>({
     method:"POST",
@@ -26,7 +25,18 @@ export function createTrafficApi(baseUrl:string, transport:typeof fetch=fetch){
     signal,
   });
   return {
-    analyze(file:File,signal?:AbortSignal){const body=new FormData();body.append("video",file);return request("/analysis-jobs",c=>c.videoAnalysisJob,{method:"POST",body,signal})},
+    analyze(file: File, signal?: AbortSignal, options?: { outputHeight: "720" | "original"; calibration?: Wire.CameraCalibration }) {
+      const body = new FormData();
+      body.append("video", file);
+      if (options) body.append("output_height", options.outputHeight);
+      if (options?.calibration) body.append("calibration", JSON.stringify(options.calibration));
+      return request("/analysis-jobs", c => c.videoAnalysisJob, { method: "POST", body, signal });
+    },
+    validateCalibration(calibration: Wire.CameraCalibration) {
+      const body = new FormData();
+      body.append("calibration", JSON.stringify(calibration));
+      return request("/analysis-jobs/calibration/validate", c => c.calibrationValidation, { method: "POST", body });
+    },
     analysis(id:string,signal?:AbortSignal){return request("/analysis-jobs/"+key(id),c=>c.videoAnalysisJob,{signal})},
     cancelAnalysis(id:string,signal?:AbortSignal){return request("/analysis-jobs/"+key(id)+"/cancel",c=>c.videoAnalysisJob,{method:"POST",signal})},
     simulate(input:Wire.SimulationRequest,signal?:AbortSignal,key?:string){return request("/simulations",c=>c.simulationStatus,c=>json(c.simulationRequest.parse(input),signal,key))},

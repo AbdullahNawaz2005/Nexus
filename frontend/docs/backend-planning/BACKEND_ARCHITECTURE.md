@@ -1,4 +1,4 @@
-# TRAFFIC.AI — Backend System Architecture
+# Nexus — Backend System Architecture
 
 **Document Version:** 1.0.0  
 **Target Audience:** Lead Backend Architect, Downstream Engineering Agent (Claude Opus 4.6)  
@@ -153,7 +153,7 @@ from pathlib import Path
 
 class Settings(BaseSettings):
     API_V1_PREFIX: str = "/api/v1"
-    PROJECT_NAME: str = "TRAFFIC.AI Backend"
+    PROJECT_NAME: str = "Nexus Backend"
     SUMO_BINARY: str = "sumo"              # Headless executable (or sumo-gui if debugging)
     SUMO_STEP_LENGTH: float = 0.1          # 10 Hz sampling (100 ms)
     DEFAULT_NETWORK_ID: str = "junction-v1"

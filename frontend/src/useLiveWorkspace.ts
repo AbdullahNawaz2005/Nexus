@@ -1,15 +1,16 @@
 import { useEffect, useRef, useState } from "react";
 import { ApiError, createTrafficApi } from "./api/client";
 import type { ComparisonResult, SimulationStatus } from "./api/contracts";
-import { compass, isActive, liveError, requestFor, roles, type BaseRequest, type Role } from "./live";
+import { compass, isActive, liveError, requestFor, roles, type BaseRequest, type Role, type VideoScenario } from "./live";
 
 type Ids = Partial<Record<Role, string>>;
 type Batch = { scenario: string; base: BaseRequest; requested: Role[]; ids: Ids; submission?: string };
-type Workspace = { batch?: Batch; latest?: { id: string; scenario: string } };
+type Workspace = { batch?: Batch; latest?: { id: string; scenario: string }; video?: VideoScenario & { pending: boolean } };
 type Observation = { status?: SimulationStatus; error?: string; missing?: boolean };
-const endpoint = import.meta.env.VITE_TRAFFIC_API_URL || "http://127.0.0.1:8000/api/v1";
+// A relative URL such as /api/v1 targets the server that delivered the page.
+export const endpoint = new URL(import.meta.env.VITE_TRAFFIC_API_URL || "http://127.0.0.1:8000/api/v1", window.location.origin).href;
 const storageKey = "traffic.ai.live.v1:" + endpoint;
-const api = (() => {
+export const api = (() => {
   try { return createTrafficApi(endpoint); }
   catch { return null; }
 })();
@@ -17,9 +18,15 @@ const api = (() => {
 function restore(): Workspace {
   try {
     const state: Workspace = JSON.parse(sessionStorage.getItem(storageKey) || "{}");
+    if (state.video && (!state.video.id || typeof state.video.id !== "string" ||
+      typeof state.video.pending !== "boolean" || !state.video.demand ||
+      Object.entries(state.video.demand).length === 0 ||
+      !Object.entries(state.video.demand).every(([key, value]) => compass.some(d => d === key) && Number.isFinite(value) && value > 0))) {
+      delete state.video;
+    }
     if (state.batch) {
       const base = state.batch.base;
-      if (!base || base.network_id !== "junction-v1" || base.analysis_job_id !== null ||
+      if (!base || base.network_id !== "junction-v1" || (base.analysis_job_id !== null && (typeof base.analysis_job_id !== "string" || !base.analysis_job_id)) ||
           !Number.isSafeInteger(base.seed) || base.seed < 0 ||
           !Number.isFinite(base.duration_s) || base.duration_s < 0.1 || base.duration_s > 600 ||
           !compass.every(direction => Number.isFinite(base.demand?.[direction]) && base.demand[direction] >= 0))
@@ -46,7 +53,7 @@ const pollDelay = (interval: number, signal: AbortSignal) => new Promise<void>(r
 });
 const requestSignal = (signal: AbortSignal) => AbortSignal.any([signal, AbortSignal.timeout(12_000)]);
 
-export function useLiveWorkspace(enabled: boolean) {
+export function useLiveWorkspace() {
   const [workspace, setWorkspace] = useState(restore);
   const workspaceRef = useRef(workspace);
   const [observations, setObservations] = useState<Record<string, Observation>>({});
@@ -71,7 +78,7 @@ export function useLiveWorkspace(enabled: boolean) {
   }
 
   useEffect(() => {
-    if (!enabled || !api) return;
+    if (!api) return;
     const ids: string[] = JSON.parse(tracked);
     if (!ids.length) return;
     const service = api;
@@ -113,14 +120,14 @@ export function useLiveWorkspace(enabled: boolean) {
       })();
     }
     return () => controller.abort();
-  }, [enabled, tracked, refresh]);
+  }, [tracked, refresh]);
 
   const fixed = fixedId ? observations[fixedId] : undefined;
   const adaptive = adaptiveId ? observations[adaptiveId] : undefined;
   const comparisonKey = fixed?.status?.status === "succeeded" && !fixed.error &&
     adaptive?.status?.status === "succeeded" && !adaptive.error ? fixedId + "/" + adaptiveId : "";
   useEffect(() => {
-    if (!enabled || !api || !comparisonKey || !fixedId || !adaptiveId) return;
+    if (!api || !comparisonKey || !fixedId || !adaptiveId) return;
     const controller = new AbortController();
     api.compare({ fixed_run_id: fixedId, adaptive_run_id: adaptiveId }, requestSignal(controller.signal))
       .then(value => {
@@ -132,7 +139,7 @@ export function useLiveWorkspace(enabled: boolean) {
         if (!controller.signal.aborted) setComparison({ key: comparisonKey, error: liveError(error) });
       });
     return () => controller.abort();
-  }, [enabled, comparisonKey, fixedId, adaptiveId, refresh]);
+  }, [comparisonKey, fixedId, adaptiveId, refresh]);
 
   const active = (Object.values(batch?.ids ?? {})).some(id => {
     const observation = observations[id];
@@ -147,7 +154,9 @@ export function useLiveWorkspace(enabled: boolean) {
     const submission = next.submission ?? Array.from(crypto.getRandomValues(new Uint8Array(16)),
       byte => byte.toString(16).padStart(2, "0")).join("");
     next = { ...next, submission };
-    updateWorkspace(previous => ({ ...previous, batch: next }));
+    updateWorkspace(previous => ({ ...previous, batch: next,
+      video: previous.video && { ...previous.video, pending: false },
+    }));
     try {
       for (const role of next.requested) {
         if (next.ids[role]) continue;
@@ -187,7 +196,8 @@ export function useLiveWorkspace(enabled: boolean) {
   }
 
   return {
-    api, batch, latest: workspace.latest, observations,
+    api, batch, latest: workspace.latest, video: workspace.video, observations,
+    selectVideo: (video: VideoScenario) => updateWorkspace(previous => ({ ...previous, video: { ...video, pending: true } })),
     busy, active, cancelling, commandError,
     comparison: comparison.key === comparisonKey ? comparison.value : undefined,
     comparisonError: comparison.key === comparisonKey ? comparison.error : undefined,

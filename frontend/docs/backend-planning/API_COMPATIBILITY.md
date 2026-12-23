@@ -1,4 +1,4 @@
-# TRAFFIC.AI — API Compatibility Audit & Wire Specifications
+# Nexus — API Compatibility Audit & Wire Specifications
 
 **Document Version:** 1.0.0  
 **Target Audience:** FastAPI Backend Engineering Agent (Claude Opus 4.6), QA Engineers  

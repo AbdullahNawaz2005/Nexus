@@ -28,10 +28,45 @@ function job<T extends z.ZodType>(result:T){
     base.extend({status:z.literal("failed"),error}),
   ]);
 }
+export const approaches = ["North", "South", "East", "West"] as const;
+const approach = z.enum(approaches);
+const unitPoint = z.tuple([z.number().min(0).max(1), z.number().min(0).max(1)]);
+export const cameraCalibration = z.object({
+  schema_version: z.literal(2),
+  coordinate_space: z.literal("upright_normalized"),
+  camera_id: z.string(),
+  reference: z.object({ width: count.positive(), height: count.positive() }),
+  regions: z.array(z.object({
+    id: id,
+    approach,
+    polygon: z.array(unitPoint),
+    counting_line: z.array(unitPoint),
+    stop_line: z.array(unitPoint),
+  })).max(4),
+  settings: z.object({
+    stop_radius: seconds,
+    stop_seconds: seconds,
+    max_gap_seconds: seconds,
+  }).partial().optional(),
+});
+export type CameraCalibration = z.infer<typeof cameraCalibration>;
+export const calibrationValidation = z.object({ valid: z.literal(true) });
+const approachMeasurements = z.object({
+  observed_tracks: count.nullish(),
+  inbound_count: count, peak_queued_vehicles: count, peak_stopped_vehicles: count,
+  waiting_vehicle_seconds: seconds,
+});
 /** Absent approaches mean unobserved. Zero is an observed zero. */
 export const videoAnalysisJob=job(z.object({
   duration_s:seconds.positive(),unique_vehicles:count,
   observed_demand:z.partialRecord(direction,seconds),
+  demand_exclusions: z.partialRecord(direction, id).optional(),
+  traffic_measurements: z.object({
+    valid_samples: count,
+    observation_s: seconds.nullish(),
+    invalid_timestamp_samples: count,
+    approaches: z.partialRecord(approach, approachMeasurements),
+  }).nullish(),
 }));
 export type VideoAnalysisJob=z.infer<typeof videoAnalysisJob>;
 export const metrics=z.object({mean_stopped_s:seconds.nullable(),mean_queue_vehicles:seconds,exited_vehicles:count});

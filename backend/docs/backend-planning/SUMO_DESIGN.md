@@ -1,4 +1,4 @@
-# TRAFFIC.AI — SUMO & TraCI Simulation Engine Specification
+# Nexus — SUMO & TraCI Simulation Engine Specification
 
 **Document Version:** 1.0.0  
 **Target Audience:** Backend Simulation Engineers, Downstream Agent (Claude Opus 4.6)  

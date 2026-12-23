@@ -124,3 +124,16 @@ test("invalid requests and obsolete polls stop before transport", async () => {
   await assert.rejects(api.simulation("unused", stop.signal), { name: "AbortError" });
   await assert.rejects(api.simulate({ seed: -1 }), { name: "ZodError" });
 });
+
+test("video demand leaves omitted inputs empty and keeps paired provenance", async () => {
+  const { requestFor, videoDemandFields } = await import("../src/live.ts");
+  const video = { id: "analysis-one", demand: { east: 540.21 } };
+  const previous = { analysis_job_id: "analysis-one", network_id: "junction-v1", seed: 42,
+    duration_s: 120, demand: { north: 90, south: 0, east: 500, west: 20 } };
+  assert.deepEqual(videoDemandFields(video), ["", "", "540.21", ""]);
+  assert.deepEqual(videoDemandFields(video, previous), ["90", "0", "540.21", "20"]);
+  assert.deepEqual(videoDemandFields({ ...video, id: "another" }, previous), ["", "", "540.21", ""]);
+  for (const role of ["fixed", "adaptive"]) {
+    assert.equal(requestFor(previous, role).analysis_job_id, "analysis-one");
+  }
+});

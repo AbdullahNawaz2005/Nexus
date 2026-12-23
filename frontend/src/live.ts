@@ -6,6 +6,8 @@ export type Role = "fixed" | "adaptive";
 export const roles: Role[] = ["fixed", "adaptive"];
 export const controllerNames = { fixed: "Fixed-Time", adaptive: "Mamdani" };
 export type Api = ReturnType<typeof createTrafficApi>;
+export const videoSource = "Analyzed video";
+export type VideoScenario = { id: string; demand: Partial<TrafficDemand> };
 export type BaseRequest = Omit<SimulationRequest, "controller">;
 export type Completed = Extract<SimulationStatus, { status: "succeeded" }>;
 export const isActive = (status?: SimulationStatus) =>
@@ -18,6 +20,14 @@ export const realPresets: Record<string, TrafficDemand> = {
   "North Dominant": { north: 900, south: 60, east: 180, west: 120 },
   "Zero Demand": { north: 0, south: 0, east: 0, west: 0 },
 };
+
+export function videoDemandFields(video: VideoScenario, previous?: BaseRequest) {
+  return compass.map(direction => {
+    const value = video.demand[direction] ??
+      (previous?.analysis_job_id === video.id ? previous.demand[direction] : undefined);
+    return value === undefined ? "" : String(value);
+  });
+}
 
 export function requestFor(base: BaseRequest, role: Role): SimulationRequest {
   return {

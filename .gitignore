@@ -40,4 +40,13 @@ frontend/.impeccable/
 # Generated QA artifacts
 frontend/qa/
 
+.agents/
+.codex/
+.impeccable/
+skills-lock.json
+
 git-add-output.txt
+
+# Local inference checkpoints and exports
+backend/models/
+backend/vision-output/
